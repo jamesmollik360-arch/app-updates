@@ -1,0 +1,24 @@
+{
+  "updater": {
+    "version": "1.0.0",
+    "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v1.0.0/AppUpdateHelper_Setup_v1.0.0.exe",
+    "sha256": "390ec41ad23a1293c67e18c5ae574b1f0127d3cbcacf3c7f51d43f9768c80b52"
+  },
+  "apps": [
+    {
+      "id": "ashvoice_studio",
+      "name": "AshVoice Studio",
+      "exe_name": "AshVoiceStudio.exe",
+      "inno_app_id": "{C3A9B1E4-7D28-4B16-A5F2-91E40C8B3D77}_is1",
+      "default_paths": [
+        "%ProgramFiles%\\AshVoice Studio",
+        "%LOCALAPPDATA%\\AshVoice Studio",
+        "%LOCALAPPDATA%\\Programs\\AshVoice Studio"
+      ],
+      "latest_version": "2.0.0",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v1.0.0/AshVoiceStudio_Setup_v2.0.0.exe",
+      "sha256": "cc224aff459c2fd6797066d0ed7c0f72c197735e15e1f921319ff970f0b011dd",
+      "changelog": "Added VoxCPM2 48kHz engine and Studio Dialogue mastering."
+    }
+  ]
+}
