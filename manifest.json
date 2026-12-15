@@ -19,6 +19,23 @@
                      "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.0.1/AshVoiceStudio_Setup_v2.0.1.exe",
                      "sha256":  "542f0210b985e9f6c32f7957ee155ea0ccb4f945c2e50764f436941cad7f8ab6",
                      "changelog":  "Added pronunciation override dictionary (Xi Jinping, President Xi, and custom overrides) for accurate TTS pronunciation."
+                 },
+                 {
+                     "id":  "ashclipper_pro",
+                     "name":  "AshClipperPro",
+                     "exe_name":  "AshClipperPro.exe",
+                     "inno_app_id":  "{8F9E3A1B-6C4D-4F21-9A77-2D4C9E5B1A02}_is1",
+                     "default_paths":  [
+                                           "%ProgramFiles%\\StreamClipper",
+                                           "%ProgramFiles%\\Ash Clipper Pro",
+                                           "%ProgramFiles%\\AshClipperPro",
+                                           "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
+                                           "%LOCALAPPDATA%\\AshClipperPro"
+                                       ],
+                     "latest_version":  "2.0.0",
+                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/ashclipper-v2.0.0/Ash_Clipper_Pro_Setup.exe",
+                     "sha256":  "856fc82b086e9b36fe017fd5019e3b4bd2d0e164b0c1a9c99f0ef7a1500e6e0a",
+                     "changelog":  "Initial release with AppUpdateHelper auto-update support."
                  }
              ]
 }
