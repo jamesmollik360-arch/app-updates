@@ -15,10 +15,10 @@
                                            "%LOCALAPPDATA%\\AshVoice Studio",
                                            "%LOCALAPPDATA%\\Programs\\AshVoice Studio"
                                        ],
-                     "latest_version":  "2.0.2",
-                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.0.2/AshVoiceStudio_Setup_v2.0.2.exe",
-                     "sha256":  "65b3d4a99a5ed1ddc1a80bcb23740ea4a9157f4790da09a75334702096f0f7e5",
-                     "changelog":  "NVIDIA RTX 50-series (Blackwell sm_120) support via PyTorch CUDA 12.8 (cu128), automatic GPU arch pre-flight repair, byte-level HF download progress, and fixed duplicate GPU badge."
+                     "latest_version":  "2.0.3",
+                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.0.3/AshVoiceStudio_Setup_v2.0.3.exe",
+                     "sha256":  "967a628ec9882f12ce67f7438a5849bd9db792782b0fdfd5c32ad0ba37c0236e",
+                     "changelog":  "Fixed Warm TTS daemon crash on Windows NVIDIA / 8 GB GPUs (disabled torch.compile, per-chunk VRAM cleanup, Whisper before load, real crash logs \u0026 auto-recovery)."
                  },
                  {
                      "id":  "ashclipper_pro",
