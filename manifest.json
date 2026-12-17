@@ -32,10 +32,10 @@
                                            "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
                                            "%LOCALAPPDATA%\\AshClipperPro"
                                        ],
-                     "latest_version":  "2.0.0",
-                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/ashclipper-v2.0.0/Ash_Clipper_Pro_Setup.exe",
-                     "sha256":  "856fc82b086e9b36fe017fd5019e3b4bd2d0e164b0c1a9c99f0ef7a1500e6e0a",
-                     "changelog":  "Initial release with AppUpdateHelper auto-update support."
+                     "latest_version":  "2.1.0",
+                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.1.0/Ash_Clipper_Pro_Setup_v2.1.0.exe",
+                     "sha256":  "8882c9c1f11b8f1da70ba55971e795975cf916221366d75b85a240ecf8311d3b",
+                     "changelog":  "Added Contact-Sheet Vision LLM B-Roll Reranker (Ollama/Gemini Vision auto-routing, 1-shot retry on rejected candidates, Editing Room AI Pick badge \u0026 1-click Vision Re-Rank, and MCP support)."
                  }
              ]
 }
