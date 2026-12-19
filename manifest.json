@@ -1,41 +1,41 @@
 {
-    "updater":  {
-                    "version":  "1.0.0",
-                    "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/v1.0.0/AppUpdateHelper_Setup_v1.0.0.exe",
-                    "sha256":  "390ec41ad23a1293c67e18c5ae574b1f0127d3cbcacf3c7f51d43f9768c80b52"
-                },
-    "apps":  [
-                 {
-                     "id":  "ashvoice_studio",
-                     "name":  "AshVoice Studio",
-                     "exe_name":  "AshVoiceStudio.exe",
-                     "inno_app_id":  "{C3A9B1E4-7D28-4B16-A5F2-91E40C8B3D77}_is1",
-                     "default_paths":  [
-                                           "%ProgramFiles%\\AshVoice Studio",
-                                           "%LOCALAPPDATA%\\AshVoice Studio",
-                                           "%LOCALAPPDATA%\\Programs\\AshVoice Studio"
-                                       ],
-                     "latest_version":  "2.0.3",
-                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.0.3/AshVoiceStudio_Setup_v2.0.3.exe",
-                     "sha256":  "967a628ec9882f12ce67f7438a5849bd9db792782b0fdfd5c32ad0ba37c0236e",
-                     "changelog":  "Fixed Warm TTS daemon crash on Windows NVIDIA / 8 GB GPUs (disabled torch.compile, per-chunk VRAM cleanup, Whisper before load, real crash logs \u0026 auto-recovery)."
-                 },
-                 {
-                     "id":  "ashclipper_pro",
-                     "name":  "AshClipperPro",
-                     "exe_name":  "AshClipperPro.exe",
-                     "inno_app_id":  "{8F9E3A1B-6C4D-4F21-9A77-2D4C9E5B1A02}_is1",
-                     "default_paths":  [
-                                           "%ProgramFiles%\\StreamClipper",
-                                           "%ProgramFiles%\\Ash Clipper Pro",
-                                           "%ProgramFiles%\\AshClipperPro",
-                                           "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
-                                           "%LOCALAPPDATA%\\AshClipperPro"
-                                       ],
-                     "latest_version":  "2.1.0",
-                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.1.0/Ash_Clipper_Pro_Setup_v2.1.0.exe",
-                     "sha256":  "8882c9c1f11b8f1da70ba55971e795975cf916221366d75b85a240ecf8311d3b",
-                     "changelog":  "Added Contact-Sheet Vision LLM B-Roll Reranker (Ollama/Gemini Vision auto-routing, 1-shot retry on rejected candidates, Editing Room AI Pick badge \u0026 1-click Vision Re-Rank, and MCP support)."
-                 }
-             ]
+  "updater": {
+    "version": "1.0.0",
+    "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v1.0.0/AppUpdateHelper_Setup_v1.0.0.exe",
+    "sha256": "390ec41ad23a1293c67e18c5ae574b1f0127d3cbcacf3c7f51d43f9768c80b52"
+  },
+  "apps": [
+    {
+      "id": "ashvoice_studio",
+      "name": "AshVoice Studio",
+      "exe_name": "AshVoiceStudio.exe",
+      "inno_app_id": "{C3A9B1E4-7D28-4B16-A5F2-91E40C8B3D77}_is1",
+      "default_paths": [
+        "%ProgramFiles%\\AshVoice Studio",
+        "%LOCALAPPDATA%\\AshVoice Studio",
+        "%LOCALAPPDATA%\\Programs\\AshVoice Studio"
+      ],
+      "latest_version": "2.0.3",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.0.3/AshVoiceStudio_Setup_v2.0.3.exe",
+      "sha256": "967a628ec9882f12ce67f7438a5849bd9db792782b0fdfd5c32ad0ba37c0236e",
+      "changelog": "Fixed Warm TTS daemon crash on Windows NVIDIA / 8 GB GPUs (disabled torch.compile, per-chunk VRAM cleanup, Whisper before load, real crash logs & auto-recovery)."
+    },
+    {
+      "id": "ashclipper_pro",
+      "name": "AshClipperPro",
+      "exe_name": "AshClipperPro.exe",
+      "inno_app_id": "{8F9E3A1B-6C4D-4F21-9A77-2D4C9E5B1A02}_is1",
+      "default_paths": [
+        "%ProgramFiles%\\StreamClipper",
+        "%ProgramFiles%\\Ash Clipper Pro",
+        "%ProgramFiles%\\AshClipperPro",
+        "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
+        "%LOCALAPPDATA%\\AshClipperPro"
+      ],
+      "latest_version": "2.1.1",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.1.1/Ash_Clipper_Pro_Setup_v2.1.1.exe",
+      "sha256": "2eec4a7b08c9ea8ef4568aca8b1f345ac2ff69d1eeaa03ddae76d09a7ad3ae90",
+      "changelog": "Hotfix v2.1.1: Fixed silent YouTube download hang at 12% with live yt-dlp log streaming, IPv4/socket-timeout & 45s init watchdog, automatic Deno JS runtime setup, spaces-safe output paths, and a Cancel Stuck Job button."
+    }
+  ]
 }
