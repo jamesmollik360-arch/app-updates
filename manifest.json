@@ -32,10 +32,10 @@
         "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
         "%LOCALAPPDATA%\\AshClipperPro"
       ],
-      "latest_version": "2.2.0",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.2.0/Ash_Clipper_Pro_Setup_v2.2.0.exe",
-      "sha256": "5ea23f9815a4c7d521ee4559ae5c571674bb507c23140000bbec73a0bd317e43",
-      "changelog": "v2.2.0: Added Gemini Director & Helper Model Selectors (with pricing hints & Custom Model ID), Fetch Live Models button, 429/503 Auto-Fallback Cascade, live per-call token & USD cost logging, Settings Spend Meter with daily limit & Reset Counter, and MCP spend/model status."
+      "latest_version": "2.2.1",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.2.1/Ash_Clipper_Pro_Setup_v2.2.1.exe",
+      "sha256": "63a05295bf738183580f69b813f98acbfe63392e3fde8f175e3b61e93e4fb2b7",
+      "changelog": "Hotfix v2.2.1: Cuts Gemini token burn ~80% with thinking_level (low/minimal) + max_output_tokens caps, fixes Gemini 3.8 Flash / Flash-Lite pricing & VAT spend readout, enforces downward-only fallback cascade + hard Daily Spend Limit guard, skips redundant Intro Guard LLM calls, and fixes blank Story Director Mode dropdown."
     }
   ]
 }
