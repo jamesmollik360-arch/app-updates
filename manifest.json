@@ -15,10 +15,10 @@
         "%LOCALAPPDATA%\\AshVoice Studio",
         "%LOCALAPPDATA%\\Programs\\AshVoice Studio"
       ],
-      "latest_version": "2.0.3",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.0.3/AshVoiceStudio_Setup_v2.0.3.exe",
-      "sha256": "967a628ec9882f12ce67f7438a5849bd9db792782b0fdfd5c32ad0ba37c0236e",
-      "changelog": "Fixed Warm TTS daemon crash on Windows NVIDIA / 8 GB GPUs (disabled torch.compile, per-chunk VRAM cleanup, Whisper before load, real crash logs & auto-recovery)."
+      "latest_version": "2.0.4",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.0.4/AshVoiceStudio_Setup_v2.0.4.exe",
+      "sha256": "02c57a03f1b653f6b311c6807c2131d701025999fbcaf25aae784529f88bc49c",
+      "changelog": "Optimized VoxCPM2 speed & VRAM on 8 GB NVIDIA GPUs (RTX 5060 Blackwell): removed per-chunk empty_cache stalls, enforced bfloat16 autocast + right-sized KV cache + cached prompt_cache, and added per-chunk RTF/VRAM diagnostics in logs/worker.log."
     },
     {
       "id": "ashclipper_pro",
