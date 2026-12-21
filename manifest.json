@@ -15,10 +15,10 @@
         "%LOCALAPPDATA%\\AshVoice Studio",
         "%LOCALAPPDATA%\\Programs\\AshVoice Studio"
       ],
-      "latest_version": "2.0.4",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.0.4/AshVoiceStudio_Setup_v2.0.4.exe",
-      "sha256": "32db46f8e97b94ea8bfc82cf11f41d261079b56ef63892a77dca4bf21e2dfe64",
-      "changelog": "Optimized VoxCPM2 speed & VRAM on 8 GB NVIDIA GPUs (bfloat16 autocast, right-sized KV cache, cached prompt_cache, no per-chunk empty_cache stalls, per-chunk RTF/VRAM logs) and permanently fixed Windows uv os error 448 (untrusted mount point) with UV_DATA_DIR redirect & junction self-heal."
+      "latest_version": "2.0.5",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.0.5/AshVoiceStudio_Setup_v2.0.5.exe",
+      "sha256": "437d099ebb9c7498ac9e817a99aab35ae20b194a47491baf7f48afaa2a1d2838",
+      "changelog": "VoxCPM2 throughput optimization: cached build_prompt_cache per (voice_id, mtime), 420-char sentence chunking (2-3 chunks vs 7), Quality/Speed steps selector (6/8/10), retry_badcase cap + retry warnings, verified bfloat16 + TF32 logging, and optional Experimental GPU Acceleration (triton-windows + torch.compile) with safe fallback."
     },
     {
       "id": "ashclipper_pro",
