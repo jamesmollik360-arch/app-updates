@@ -32,10 +32,10 @@
         "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
         "%LOCALAPPDATA%\\AshClipperPro"
       ],
-      "latest_version": "2.1.1",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.1.1/Ash_Clipper_Pro_Setup_v2.1.1.exe",
-      "sha256": "2eec4a7b08c9ea8ef4568aca8b1f345ac2ff69d1eeaa03ddae76d09a7ad3ae90",
-      "changelog": "Hotfix v2.1.1: Fixed silent YouTube download hang at 12% with live yt-dlp log streaming, IPv4/socket-timeout & 45s init watchdog, automatic Deno JS runtime setup, spaces-safe output paths, and a Cancel Stuck Job button."
+      "latest_version": "2.1.2",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.1.2/Ash_Clipper_Pro_Setup_v2.1.2.exe",
+      "sha256": "331913c78c831b596dbdd8993b398730b8f452e82f0681800d41b00793994a4f",
+      "changelog": "Hotfix v2.1.2: Fixed streamlink/yt-dlp urllib3 _PERCENT_RE crash, replaced 45s startup timeout with 90s true inactivity watchdog (180s cap), and prioritized fast direct HTTPS MP4/M4A over slow HLS format 616."
     }
   ]
 }
