@@ -32,10 +32,10 @@
         "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
         "%LOCALAPPDATA%\\AshClipperPro"
       ],
-      "latest_version": "2.1.2",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.1.2/Ash_Clipper_Pro_Setup_v2.1.2.exe",
-      "sha256": "331913c78c831b596dbdd8993b398730b8f452e82f0681800d41b00793994a4f",
-      "changelog": "Hotfix v2.1.2: Fixed streamlink/yt-dlp urllib3 _PERCENT_RE crash, replaced 45s startup timeout with 90s true inactivity watchdog (180s cap), and prioritized fast direct HTTPS MP4/M4A over slow HLS format 616."
+      "latest_version": "2.2.0",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.2.0/Ash_Clipper_Pro_Setup_v2.2.0.exe",
+      "sha256": "5ea23f9815a4c7d521ee4559ae5c571674bb507c23140000bbec73a0bd317e43",
+      "changelog": "v2.2.0: Added Gemini Director & Helper Model Selectors (with pricing hints & Custom Model ID), Fetch Live Models button, 429/503 Auto-Fallback Cascade, live per-call token & USD cost logging, Settings Spend Meter with daily limit & Reset Counter, and MCP spend/model status."
     }
   ]
 }
