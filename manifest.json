@@ -1,56 +1,56 @@
 {
-    "updater":  {
-                    "version":  "1.0.0",
-                    "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/v1.0.0/AppUpdateHelper_Setup_v1.0.0.exe",
-                    "sha256":  "390ec41ad23a1293c67e18c5ae574b1f0127d3cbcacf3c7f51d43f9768c80b52"
-                },
-    "apps":  [
-                 {
-                     "id":  "ashvoice_studio",
-                     "name":  "AshVoice Studio",
-                     "exe_name":  "AshVoiceStudio.exe",
-                     "inno_app_id":  "{C3A9B1E4-7D28-4B16-A5F2-91E40C8B3D77}_is1",
-                     "default_paths":  [
-                                           "%ProgramFiles%\\AshVoice Studio",
-                                           "%LOCALAPPDATA%\\AshVoice Studio",
-                                           "%LOCALAPPDATA%\\Programs\\AshVoice Studio"
-                                       ],
-                     "latest_version":  "2.0.5",
-                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.0.5/AshVoiceStudio_Setup_v2.0.5.exe",
-                     "sha256":  "437d099ebb9c7498ac9e817a99aab35ae20b194a47491baf7f48afaa2a1d2838",
-                     "changelog":  "VoxCPM2 throughput optimization: cached build_prompt_cache per (voice_id, mtime), 420-char sentence chunking (2-3 chunks vs 7), Quality/Speed steps selector (6/8/10), retry_badcase cap + retry warnings, verified bfloat16 + TF32 logging, and optional Experimental GPU Acceleration (triton-windows + torch.compile) with safe fallback."
-                 },
-                 {
-                     "id":  "ashclipper_pro",
-                     "name":  "AshClipperPro",
-                     "exe_name":  "AshClipperPro.exe",
-                     "inno_app_id":  "{8F9E3A1B-6C4D-4F21-9A77-2D4C9E5B1A02}_is1",
-                     "default_paths":  [
-                                           "%ProgramFiles%\\StreamClipper",
-                                           "%ProgramFiles%\\Ash Clipper Pro",
-                                           "%ProgramFiles%\\AshClipperPro",
-                                           "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
-                                           "%LOCALAPPDATA%\\AshClipperPro"
-                                       ],
-                     "latest_version":  "2.2.1",
-                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.2.1/Ash_Clipper_Pro_Setup_v2.2.1.exe",
-                     "sha256":  "63a05295bf738183580f69b813f98acbfe63392e3fde8f175e3b61e93e4fb2b7",
-                     "changelog":  "Hotfix v2.2.1: Cuts Gemini token burn ~80% with thinking_level (low/minimal) + max_output_tokens caps, fixes Gemini 3.8 Flash / Flash-Lite pricing \u0026 VAT spend readout, enforces downward-only fallback cascade + hard Daily Spend Limit guard, skips redundant Intro Guard LLM calls, and fixes blank Story Director Mode dropdown."
-                 },
-                 {
-                     "id":  "ash_upwork_job_hunter",
-                     "name":  "Ash Upwork Job Hunter",
-                     "exe_name":  "AshUpworkJobHunter.exe",
-                     "inno_app_id":  "{B4E7F2A9-3C18-4D65-9E41-7A2F8B6C0D19}_is1",
-                     "default_paths":  [
-                                           "%ProgramFiles%\\Ash Upwork Job Hunter",
-                                           "%LOCALAPPDATA%\\Ash Upwork Job Hunter",
-                                           "%LOCALAPPDATA%\\Programs\\Ash Upwork Job Hunter"
-                                       ],
-                     "latest_version":  "1.1.0",
-                     "download_url":  "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.1.0/AshUpworkJobHunter_Setup_v1.1.0.exe",
-                     "sha256":  "5cf1cb73419882add7def7455870d014b98ab98b3d891a4eafe95a8d64a056ca",
-                     "changelog":  "Phase 1: Ash Upwork Job Hunter rebrand, Upwork-style UI, frameless splash screen, Portfolio Manager with Fix \u0026 Teach routing, and Training Center."
-                 }
-             ]
+  "updater": {
+    "version": "1.0.0",
+    "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v1.0.0/AppUpdateHelper_Setup_v1.0.0.exe",
+    "sha256": "390ec41ad23a1293c67e18c5ae574b1f0127d3cbcacf3c7f51d43f9768c80b52"
+  },
+  "apps": [
+    {
+      "id": "ashvoice_studio",
+      "name": "AshVoice Studio",
+      "exe_name": "AshVoiceStudio.exe",
+      "inno_app_id": "{C3A9B1E4-7D28-4B16-A5F2-91E40C8B3D77}_is1",
+      "default_paths": [
+        "%ProgramFiles%\\AshVoice Studio",
+        "%LOCALAPPDATA%\\AshVoice Studio",
+        "%LOCALAPPDATA%\\Programs\\AshVoice Studio"
+      ],
+      "latest_version": "2.0.5",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.0.5/AshVoiceStudio_Setup_v2.0.5.exe",
+      "sha256": "437d099ebb9c7498ac9e817a99aab35ae20b194a47491baf7f48afaa2a1d2838",
+      "changelog": "VoxCPM2 throughput optimization: cached build_prompt_cache per (voice_id, mtime), 420-char sentence chunking (2-3 chunks vs 7), Quality/Speed steps selector (6/8/10), retry_badcase cap + retry warnings, verified bfloat16 + TF32 logging, and optional Experimental GPU Acceleration (triton-windows + torch.compile) with safe fallback."
+    },
+    {
+      "id": "ashclipper_pro",
+      "name": "AshClipperPro",
+      "exe_name": "AshClipperPro.exe",
+      "inno_app_id": "{8F9E3A1B-6C4D-4F21-9A77-2D4C9E5B1A02}_is1",
+      "default_paths": [
+        "%ProgramFiles%\\StreamClipper",
+        "%ProgramFiles%\\Ash Clipper Pro",
+        "%ProgramFiles%\\AshClipperPro",
+        "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
+        "%LOCALAPPDATA%\\AshClipperPro"
+      ],
+      "latest_version": "2.2.1",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.2.1/Ash_Clipper_Pro_Setup_v2.2.1.exe",
+      "sha256": "63a05295bf738183580f69b813f98acbfe63392e3fde8f175e3b61e93e4fb2b7",
+      "changelog": "Hotfix v2.2.1: Cuts Gemini token burn ~80% with thinking_level (low/minimal) + max_output_tokens caps, fixes Gemini 3.8 Flash / Flash-Lite pricing & VAT spend readout, enforces downward-only fallback cascade + hard Daily Spend Limit guard, skips redundant Intro Guard LLM calls, and fixes blank Story Director Mode dropdown."
+    },
+    {
+      "id": "ash_upwork_job_hunter",
+      "name": "Ash Upwork Job Hunter",
+      "exe_name": "AshUpworkJobHunter.exe",
+      "inno_app_id": "{B4E7F2A9-3C18-4D65-9E41-7A2F8B6C0D19}_is1",
+      "default_paths": [
+        "%ProgramFiles%\\Ash Upwork Job Hunter",
+        "%LOCALAPPDATA%\\Ash Upwork Job Hunter",
+        "%LOCALAPPDATA%\\Programs\\Ash Upwork Job Hunter"
+      ],
+      "latest_version": "1.4.0",
+      "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.4.0/AshUpworkJobHunter_Setup_v1.4.0.exe",
+      "sha256": "b8429711b69b919ec6f50e5c54776ed8fd67951a8dfcfff8b3de9268a23bde4b",
+      "changelog": "• Multi-turn AI Cover Letter Chat tab with quick-prompt chips, draft previews, and 1-click Apply to Draft & Train AI\n• Automatic Chat-to-Training rule learning with dismissible Rule Learned pills, Rules Learned from Chat manager, and Stage 3 prompt injection\n• Desktop & mobile Rejected Log sync parity plus 1-click Rescue & Analyze override"
+    }
+  ]
 }
