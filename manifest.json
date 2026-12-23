@@ -38,19 +38,19 @@
                      "changelog":  "Hotfix v2.2.1: Cuts Gemini token burn ~80% with thinking_level (low/minimal) + max_output_tokens caps, fixes Gemini 3.8 Flash / Flash-Lite pricing \u0026 VAT spend readout, enforces downward-only fallback cascade + hard Daily Spend Limit guard, skips redundant Intro Guard LLM calls, and fixes blank Story Director Mode dropdown."
                  },
                  {
-                     "id":  "nova_upwork_hunter",
-                     "name":  "Nova Upwork Hunter",
-                     "exe_name":  "NovaUpworkHunter.exe",
+                     "id":  "ash_upwork_job_hunter",
+                     "name":  "Ash Upwork Job Hunter",
+                     "exe_name":  "AshUpworkJobHunter.exe",
                      "inno_app_id":  "{B4E7F2A9-3C18-4D65-9E41-7A2F8B6C0D19}_is1",
                      "default_paths":  [
-                                           "%ProgramFiles%\\Nova Upwork Hunter",
-                                           "%LOCALAPPDATA%\\Programs\\Nova Upwork Hunter",
-                                           "%LOCALAPPDATA%\\Nova Upwork Hunter"
+                                           "%ProgramFiles%\\Ash Upwork Job Hunter",
+                                           "%LOCALAPPDATA%\\Ash Upwork Job Hunter",
+                                           "%LOCALAPPDATA%\\Programs\\Ash Upwork Job Hunter"
                                        ],
-                     "latest_version":  "1.0.0",
-                     "download_url":  "https://github.com/jamesmollik360-arch/nova-upwork-hunter/releases/download/v1.0.0/NovaUpworkHunter_Setup_v1.0.0.exe",
-                     "sha256":  "ae39b5ddc62e8ff3f1f098638dd6f44f6f8ce71fd8375b93285b73fedddf6e19",
-                     "changelog":  "Initial standalone release with 1-Click Upwork MCP Sign-In, dynamic account switcher, local $0 filters, and Gemini Stage 3 cover letter engine."
+                     "latest_version":  "1.1.0",
+                     "download_url":  "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.1.0/AshUpworkJobHunter_Setup_v1.1.0.exe",
+                     "sha256":  "5cf1cb73419882add7def7455870d014b98ab98b3d891a4eafe95a8d64a056ca",
+                     "changelog":  "Phase 1: Ash Upwork Job Hunter rebrand, Upwork-style UI, frameless splash screen, Portfolio Manager with Fix \u0026 Teach routing, and Training Center."
                  }
              ]
 }
