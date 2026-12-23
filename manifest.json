@@ -47,10 +47,10 @@
         "%LOCALAPPDATA%\\Ash Upwork Job Hunter",
         "%LOCALAPPDATA%\\Programs\\Ash Upwork Job Hunter"
       ],
-      "latest_version": "1.5.0",
-      "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.5.0/AshUpworkJobHunter_Setup_v1.5.0.exe",
-      "sha256": "e3623c3dc12aa21518b273612f40385d0dd6f53a44553b4f069ad8a4f8ed52fa",
-      "changelog": "• Interactive 1-Click Upwork MCP Connector & Auto-Repair Wizard (auto-installs Node.js LTS, live PATH refresh without restart, caches mcp-remote, clears stale OAuth/ports, and verifies tools)\n• Remote Scanner Control (Pause / Start / Scan Now) from mobile with 30-second decoupled PC heartbeat, live countdown, and Today API cost pill\n• Bulletproof 3-tier Windows notifications (WinRT PowerShell -EncodedCommand -> System Tray Balloon -> In-App SSE banner) with decoupled Upwork chime and real test diagnostics"
+      "latest_version": "1.6.0",
+      "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.6.0/AshUpworkJobHunter_Setup_v1.6.0.exe",
+      "sha256": "9d6f4d67be3474d0680700c465e57aca875f54061c4a2f144b8bcd8bd0c3a987",
+      "changelog": "• Interactive 1-Click Upwork MCP Connector & Auto-Repair Wizard (auto-installs Node.js LTS, refreshes PATH live without restart, pre-caches mcp-remote, clears stale OAuth tokens/ports, and runs live tool verification)\n• Permanent Android release signing & strict monotonic versionCode (10600) so mobile self-updates install cleanly in place\n• Includes Remote Scanner Control from mobile, AI Cover Letter Chat + Auto-Training, and bulletproof 3-tier Windows notifications"
     }
   ]
 }
