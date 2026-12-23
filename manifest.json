@@ -47,10 +47,10 @@
         "%LOCALAPPDATA%\\Ash Upwork Job Hunter",
         "%LOCALAPPDATA%\\Programs\\Ash Upwork Job Hunter"
       ],
-      "latest_version": "1.6.0",
-      "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.6.0/AshUpworkJobHunter_Setup_v1.6.0.exe",
-      "sha256": "9d6f4d67be3474d0680700c465e57aca875f54061c4a2f144b8bcd8bd0c3a987",
-      "changelog": "• Interactive 1-Click Upwork MCP Connector & Auto-Repair Wizard (auto-installs Node.js LTS, refreshes PATH live without restart, pre-caches mcp-remote, clears stale OAuth tokens/ports, and runs live tool verification)\n• Permanent Android release signing & strict monotonic versionCode (10600) so mobile self-updates install cleanly in place\n• Includes Remote Scanner Control from mobile, AI Cover Letter Chat + Auto-Training, and bulletproof 3-tier Windows notifications"
+      "latest_version": "1.7.0",
+      "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.7.0/AshUpworkJobHunter_Setup_v1.7.0.exe",
+      "sha256": "5b7eff2bede70b84fc048670c3b91f8596fffbc690260876c9151cc536349819",
+      "changelog": "• Built-in Antigravity MCP Server (18 dual-mode tools + 4 resources via AshUpworkJobHunter.exe --mcp) so Google Antigravity can inspect jobs, refine/train cover letters, control the scanner, rescue rejected jobs, and manage Portfolio & Training Center\n• 1-Click Antigravity (and Claude Desktop / Claude Code / Cursor) MCP Connector in Settings with atomic .bak backups and live stdio JSON-RPC handshake self-test\n• Includes 1-Click Upwork MCP Connector & Auto-Repair Wizard, Remote Scanner Control, and permanent Android release signing"
     }
   ]
 }
