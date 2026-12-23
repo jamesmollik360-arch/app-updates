@@ -49,8 +49,8 @@
       ],
       "latest_version": "1.4.0",
       "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.4.0/AshUpworkJobHunter_Setup_v1.4.0.exe",
-      "sha256": "b8429711b69b919ec6f50e5c54776ed8fd67951a8dfcfff8b3de9268a23bde4b",
-      "changelog": "• Multi-turn AI Cover Letter Chat tab with quick-prompt chips, draft previews, and 1-click Apply to Draft & Train AI\n• Automatic Chat-to-Training rule learning with dismissible Rule Learned pills, Rules Learned from Chat manager, and Stage 3 prompt injection\n• Desktop & mobile Rejected Log sync parity plus 1-click Rescue & Analyze override"
+      "sha256": "1ff6c59aee0683bcc54cdcaba7522789b3b954baf0e0347932e121180ce95c0c",
+      "changelog": "• Multi-turn AI Cover Letter Chat tab with quick-prompt chips, draft previews, and 1-click Apply to Draft & Train AI\n• Automatic Chat-to-Training rule learning with dismissible Rule Learned pills, Rules Learned from Chat manager, and Stage 3 prompt injection\n• Remote Scanner Control (Start / Pause / Scan Now) from mobile with 30-second decoupled PC heartbeat & live countdown\n• Desktop & mobile Rejected Log sync parity plus 1-click Rescue & Analyze override"
     }
   ]
 }
