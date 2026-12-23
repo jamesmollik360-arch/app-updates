@@ -47,10 +47,10 @@
         "%LOCALAPPDATA%\\Ash Upwork Job Hunter",
         "%LOCALAPPDATA%\\Programs\\Ash Upwork Job Hunter"
       ],
-      "latest_version": "1.4.0",
-      "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.4.0/AshUpworkJobHunter_Setup_v1.4.0.exe",
-      "sha256": "1ff6c59aee0683bcc54cdcaba7522789b3b954baf0e0347932e121180ce95c0c",
-      "changelog": "• Multi-turn AI Cover Letter Chat tab with quick-prompt chips, draft previews, and 1-click Apply to Draft & Train AI\n• Automatic Chat-to-Training rule learning with dismissible Rule Learned pills, Rules Learned from Chat manager, and Stage 3 prompt injection\n• Remote Scanner Control (Start / Pause / Scan Now) from mobile with 30-second decoupled PC heartbeat & live countdown\n• Desktop & mobile Rejected Log sync parity plus 1-click Rescue & Analyze override"
+      "latest_version": "1.5.0",
+      "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.5.0/AshUpworkJobHunter_Setup_v1.5.0.exe",
+      "sha256": "9bff7523951c4a018eb4822c3c6d583cb27158ca64ed966312567a0128a7feb2",
+      "changelog": "• Remote Scanner Control (Pause / Start / Scan Now) from mobile with 30-second decoupled PC heartbeat, live countdown, and Today API cost pill\n• Bulletproof 3-tier Windows notifications (WinRT PowerShell -EncodedCommand with explicit path & persistent icon -> System Tray Balloon -> In-App SSE banner) with decoupled Upwork chime and real test diagnostics\n• Registered Start Menu AppUserModelID for reliable Windows 10/11 toast delivery across all PCs"
     }
   ]
 }
