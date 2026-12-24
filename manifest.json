@@ -47,10 +47,10 @@
         "%LOCALAPPDATA%\\Ash Upwork Job Hunter",
         "%LOCALAPPDATA%\\Programs\\Ash Upwork Job Hunter"
       ],
-      "latest_version": "1.8.0",
-      "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.8.0/AshUpworkJobHunter_Setup_v1.8.0.exe",
-      "sha256": "9c2f5c9da3a55d53b21cc7571706ad1396745c38e5e5154baa8d9ef2363264cc",
-      "changelog": "• Delta-Only Cloud Sync (99.6% fewer Cloudflare D1 writes — <500 rows/day per user): row-level SHA-256 diffing in sync_state.json, zero HTTP push when unchanged, no-op WHERE guards on all upserts, and conditional rejected_jobs pruning (>200 rows only)\n• Zero-Write 30s Remote Polling (GET /api/sync/poll = 0 D1 writes) + single-row pc_status heartbeat throttled to state changes or every 5 minutes (7-min mobile online window)\n• Includes 1-Click Antigravity MCP Server & Connector (18 tools via --mcp) and permanent Android release signing"
+      "latest_version": "1.9.0",
+      "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.9.0/AshUpworkJobHunter_Setup_v1.9.0.exe",
+      "sha256": "63f5763e737b5a9e2245f415e5074348e58167c779bea7fb4383c9a2b64c926b",
+      "changelog": "• New app icon (upwork-icon.png) across Android adaptive mipmaps, splash/pairing screens, and mobile web UI favicon/header\n• Mobile Job Details upgrades: synced proposal count tier, full original job post under Cover Letter, and non-overlapping left-aligned Apply now / Details top bar\n• Portfolio Copy button, Noto Sans Bengali tabular numbers, strict ISO-8601 chronological Job Feed sorting, Back-to-Home + Yes/No exit dialog, and approved-only high-priority sound notifications (0 D1 writes)"
     }
   ]
 }
