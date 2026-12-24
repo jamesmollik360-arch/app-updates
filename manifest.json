@@ -47,10 +47,10 @@
         "%LOCALAPPDATA%\\Ash Upwork Job Hunter",
         "%LOCALAPPDATA%\\Programs\\Ash Upwork Job Hunter"
       ],
-      "latest_version": "1.7.0",
-      "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.7.0/AshUpworkJobHunter_Setup_v1.7.0.exe",
-      "sha256": "5b7eff2bede70b84fc048670c3b91f8596fffbc690260876c9151cc536349819",
-      "changelog": "• Built-in Antigravity MCP Server (18 dual-mode tools + 4 resources via AshUpworkJobHunter.exe --mcp) so Google Antigravity can inspect jobs, refine/train cover letters, control the scanner, rescue rejected jobs, and manage Portfolio & Training Center\n• 1-Click Antigravity (and Claude Desktop / Claude Code / Cursor) MCP Connector in Settings with atomic .bak backups and live stdio JSON-RPC handshake self-test\n• Includes 1-Click Upwork MCP Connector & Auto-Repair Wizard, Remote Scanner Control, and permanent Android release signing"
+      "latest_version": "1.8.0",
+      "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.8.0/AshUpworkJobHunter_Setup_v1.8.0.exe",
+      "sha256": "9c2f5c9da3a55d53b21cc7571706ad1396745c38e5e5154baa8d9ef2363264cc",
+      "changelog": "• Delta-Only Cloud Sync (99.6% fewer Cloudflare D1 writes — <500 rows/day per user): row-level SHA-256 diffing in sync_state.json, zero HTTP push when unchanged, no-op WHERE guards on all upserts, and conditional rejected_jobs pruning (>200 rows only)\n• Zero-Write 30s Remote Polling (GET /api/sync/poll = 0 D1 writes) + single-row pc_status heartbeat throttled to state changes or every 5 minutes (7-min mobile online window)\n• Includes 1-Click Antigravity MCP Server & Connector (18 tools via --mcp) and permanent Android release signing"
     }
   ]
 }
