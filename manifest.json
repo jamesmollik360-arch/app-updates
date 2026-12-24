@@ -47,10 +47,10 @@
         "%LOCALAPPDATA%\\Ash Upwork Job Hunter",
         "%LOCALAPPDATA%\\Programs\\Ash Upwork Job Hunter"
       ],
-      "latest_version": "1.9.0",
-      "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.9.0/AshUpworkJobHunter_Setup_v1.9.0.exe",
-      "sha256": "63f5763e737b5a9e2245f415e5074348e58167c779bea7fb4383c9a2b64c926b",
-      "changelog": "• New app icon (upwork-icon.png) across Android adaptive mipmaps, splash/pairing screens, and mobile web UI favicon/header\n• Mobile Job Details upgrades: synced proposal count tier, full original job post under Cover Letter, and non-overlapping left-aligned Apply now / Details top bar\n• Portfolio Copy button, Noto Sans Bengali tabular numbers, strict ISO-8601 chronological Job Feed sorting, Back-to-Home + Yes/No exit dialog, and approved-only high-priority sound notifications (0 D1 writes)"
+      "latest_version": "1.9.1",
+      "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.9.1/AshUpworkJobHunter_Setup_v1.9.1.exe",
+      "sha256": "7d2a8b512e98fae5cd180930f9a7bb81d2dbbeafb7b47867f12e96bd261768e9",
+      "changelog": "• Updated Windows desktop app logo (app_icon.png, icon.png, multi-resolution icon.ico, taskbar, splash screen, system tray, and toast notifications) to match the new mobile companion logo\n• Includes all v1.9.0 mobile fixes (proposal count, full original job post, non-overlapping top bar, Portfolio Copy button, Noto Sans Bengali tabular numbers, strict chronological sorting, Back-to-Home + exit confirm, approved-only sound alerts)"
     }
   ]
 }
