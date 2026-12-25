@@ -1,73 +1,71 @@
 {
-  "updater": {
-    "version": "1.0.0",
-    "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v1.0.0/AppUpdateHelper_Setup_v1.0.0.exe",
-    "sha256": "390ec41ad23a1293c67e18c5ae574b1f0127d3cbcacf3c7f51d43f9768c80b52"
-  },
-  "apps": [
-    {
-      "id": "ashvoice_studio",
-      "name": "AshVoice Studio",
-      "exe_name": "AshVoiceStudio.exe",
-      "inno_app_id": "{C3A9B1E4-7D28-4B16-A5F2-91E40C8B3D77}_is1",
-      "default_paths": [
-        "%ProgramFiles%\\AshVoice Studio",
-        "%LOCALAPPDATA%\\AshVoice Studio",
-        "%LOCALAPPDATA%\\Programs\\AshVoice Studio"
-      ],
-      "latest_version": "2.0.5",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.0.5/AshVoiceStudio_Setup_v2.0.5.exe",
-      "sha256": "437d099ebb9c7498ac9e817a99aab35ae20b194a47491baf7f48afaa2a1d2838",
-      "changelog": "VoxCPM2 throughput optimization: cached build_prompt_cache per (voice_id, mtime), 420-char sentence chunking (2-3 chunks vs 7), Quality/Speed steps selector (6/8/10), retry_badcase cap + retry warnings, verified bfloat16 + TF32 logging, and optional Experimental GPU Acceleration (triton-windows + torch.compile) with safe fallback."
-    },
-    {
-      "id": "ashclipper_pro",
-      "name": "AshClipperPro",
-      "exe_name": "AshClipperPro.exe",
-      "inno_app_id": "{8F9E3A1B-6C4D-4F21-9A77-2D4C9E5B1A02}_is1",
-      "default_paths": [
-        "%ProgramFiles%\\StreamClipper",
-        "%ProgramFiles%\\Ash Clipper Pro",
-        "%ProgramFiles%\\AshClipperPro",
-        "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
-        "%LOCALAPPDATA%\\AshClipperPro"
-      ],
-      "latest_version": "2.2.1",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.2.1/Ash_Clipper_Pro_Setup_v2.2.1.exe",
-      "sha256": "63a05295bf738183580f69b813f98acbfe63392e3fde8f175e3b61e93e4fb2b7",
-      "changelog": "Hotfix v2.2.1: Cuts Gemini token burn ~80% with thinking_level (low/minimal) + max_output_tokens caps, fixes Gemini 3.8 Flash / Flash-Lite pricing & VAT spend readout, enforces downward-only fallback cascade + hard Daily Spend Limit guard, skips redundant Intro Guard LLM calls, and fixes blank Story Director Mode dropdown."
-    },
-    {
-      "id": "ash_upwork_job_hunter",
-      "name": "Ash Upwork Job Hunter",
-      "exe_name": "AshUpworkJobHunter.exe",
-      "inno_app_id": "{B4E7F2A9-3C18-4D65-9E41-7A2F8B6C0D19}_is1",
-      "default_paths": [
-        "%ProgramFiles%\\Ash Upwork Job Hunter",
-        "%LOCALAPPDATA%\\Ash Upwork Job Hunter",
-        "%LOCALAPPDATA%\\Programs\\Ash Upwork Job Hunter"
-      ],
-      "latest_version": "1.10.0",
-      "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.10.0/AshUpworkJobHunter_Setup_v1.10.0.exe",
-      "sha256": "352185f34b6425a7970dc118d0fc056fd6b0250004abdcaadaf24f221de4b869",
-      "changelog": "• Full untruncated Upwork job descriptions (auto-retry & on-demand Fetch Full Post, zero CSS/sync clipping, and rescue payload fix)\n• Full Date + Time (BD) displayed on every job card, Job Details header, Applied/Saved, and Rejected Log across Desktop & Mobile\n• Highlighted Documentary & SaaS Video categories (Gemini + title-first deterministic fallback + backfill) with filter pills and typo-tolerant search\n• Fixed broken Desktop & Mobile/Android Settings UI layouts and topbar spacing"
-    },
-    {
-      "id": "docforge_studio",
-      "name": "DocForge Studio",
-      "exe_name": "DocForgeStudio.exe",
-      "inno_app_id": "{D9F4A1C2-7E3B-4A88-9C51-6B2E8F4D1A07}_is1",
-      "default_paths": [
-        "%ProgramFiles%\\DocForge Studio",
-        "%LOCALAPPDATA%\\Programs\\DocForge Studio",
-        "%LOCALAPPDATA%\\DocForge Studio"
-      ],
-      "github_repo": "jamesmollik360-arch/docforge-studio",
-      "asset_pattern": "DocForgeStudio_Setup_v*.exe",
-      "latest_version": "1.0.0",
-      "download_url": "https://github.com/jamesmollik360-arch/docforge-studio/releases/download/v1.0.0/DocForgeStudio_Setup_v1.0.0.exe",
-      "sha256": "d1ab9c091e15b613b92a836546f068ada669a12dcdbdeee088e5ff8f508b5aa7",
-      "changelog": "• Initial standalone release of DocForge Studio – Skyholic-style documentary editing engine\n• Full 16-tool Antigravity MCP server with built-in editorial rules and 1-click MCP Connect\n• Hybrid Intel Arc QSV + HyperFrames GPU renderer with Pixabay, Coverr, YouTube, Wikimedia, and Internet Archive media search\n• Bundled ffmpeg, ffprobe, yt-dlp, SFX, and 9 motion-graphics templates"
-    }
-  ]
+    "updater":  {
+                    "version":  "1.0.0",
+                    "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/v1.0.0/AppUpdateHelper_Setup_v1.0.0.exe",
+                    "sha256":  "390ec41ad23a1293c67e18c5ae574b1f0127d3cbcacf3c7f51d43f9768c80b52"
+                },
+    "apps":  [
+                 {
+                     "id":  "ashvoice_studio",
+                     "name":  "AshVoice Studio",
+                     "exe_name":  "AshVoiceStudio.exe",
+                     "inno_app_id":  "{C3A9B1E4-7D28-4B16-A5F2-91E40C8B3D77}_is1",
+                     "default_paths":  [
+                                           "%ProgramFiles%\\AshVoice Studio",
+                                           "%LOCALAPPDATA%\\AshVoice Studio",
+                                           "%LOCALAPPDATA%\\Programs\\AshVoice Studio"
+                                       ],
+                     "latest_version":  "2.0.5",
+                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.0.5/AshVoiceStudio_Setup_v2.0.5.exe",
+                     "sha256":  "437d099ebb9c7498ac9e817a99aab35ae20b194a47491baf7f48afaa2a1d2838",
+                     "changelog":  "VoxCPM2 throughput optimization: cached build_prompt_cache per (voice_id, mtime), 420-char sentence chunking (2-3 chunks vs 7), Quality/Speed steps selector (6/8/10), retry_badcase cap + retry warnings, verified bfloat16 + TF32 logging, and optional Experimental GPU Acceleration (triton-windows + torch.compile) with safe fallback."
+                 },
+                 {
+                     "id":  "ashclipper_pro",
+                     "name":  "AshClipperPro",
+                     "exe_name":  "AshClipperPro.exe",
+                     "inno_app_id":  "{8F9E3A1B-6C4D-4F21-9A77-2D4C9E5B1A02}_is1",
+                     "default_paths":  [
+                                           "%ProgramFiles%\\StreamClipper",
+                                           "%ProgramFiles%\\Ash Clipper Pro",
+                                           "%ProgramFiles%\\AshClipperPro",
+                                           "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
+                                           "%LOCALAPPDATA%\\AshClipperPro"
+                                       ],
+                     "latest_version":  "2.2.1",
+                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.2.1/Ash_Clipper_Pro_Setup_v2.2.1.exe",
+                     "sha256":  "63a05295bf738183580f69b813f98acbfe63392e3fde8f175e3b61e93e4fb2b7",
+                     "changelog":  "Hotfix v2.2.1: Cuts Gemini token burn ~80% with thinking_level (low/minimal) + max_output_tokens caps, fixes Gemini 3.8 Flash / Flash-Lite pricing \u0026 VAT spend readout, enforces downward-only fallback cascade + hard Daily Spend Limit guard, skips redundant Intro Guard LLM calls, and fixes blank Story Director Mode dropdown."
+                 },
+                 {
+                     "id":  "ash_upwork_job_hunter",
+                     "name":  "Ash Upwork Job Hunter",
+                     "exe_name":  "AshUpworkJobHunter.exe",
+                     "inno_app_id":  "{B4E7F2A9-3C18-4D65-9E41-7A2F8B6C0D19}_is1",
+                     "default_paths":  [
+                                           "%ProgramFiles%\\Ash Upwork Job Hunter",
+                                           "%LOCALAPPDATA%\\Ash Upwork Job Hunter",
+                                           "%LOCALAPPDATA%\\Programs\\Ash Upwork Job Hunter"
+                                       ],
+                     "latest_version":  "1.10.0",
+                     "download_url":  "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.10.0/AshUpworkJobHunter_Setup_v1.10.0.exe",
+                     "sha256":  "352185f34b6425a7970dc118d0fc056fd6b0250004abdcaadaf24f221de4b869",
+                     "changelog":  "• Full untruncated Upwork job descriptions (auto-retry \u0026 on-demand Fetch Full Post, zero CSS/sync clipping, and rescue payload fix)\n• Full Date + Time (BD) displayed on every job card, Job Details header, Applied/Saved, and Rejected Log across Desktop \u0026 Mobile\n• Highlighted Documentary \u0026 SaaS Video categories (Gemini + title-first deterministic fallback + backfill) with filter pills and typo-tolerant search\n• Fixed broken Desktop \u0026 Mobile/Android Settings UI layouts and topbar spacing"
+                 },
+                 {
+                     "id":  "docforge_studio",
+                     "name":  "DocForge Studio",
+                     "exe_name":  "DocForgeStudio.exe",
+                     "inno_app_id":  "{D9F4A1C2-7E3B-4A88-9C51-6B2E8F4D1A07}_is1",
+                     "default_paths":  [
+                                           "%ProgramFiles%\\DocForge Studio",
+                                           "%LOCALAPPDATA%\\Programs\\DocForge Studio",
+                                           "%LOCALAPPDATA%\\DocForge Studio"
+                                       ],
+                     "latest_version":  "1.1.0",
+                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.1.0/DocForgeStudio_Setup_v1.1.0.exe",
+                     "sha256":  "b8c9604d670fa3505e7f5a1a89e0918849f031803f7ea46ffe852411843c2acf",
+                     "changelog":  "• New Client Editing Styles System (5. Client Styles tab + SQLite + 5 MCP tools) so users can create \u0026 reuse per-client styles with Antigravity\n• 1-Click Connect MCP now auto-installs the client-editing-styles Antigravity skill on any PC\n• Added 8 new documentary templates (tactical map pin, odometer date, waving flag pill, rolling number badge, silhouette scale comparison, trajectory range arc)\n• Added Music Volume slider (0-100%) and BGM track selector in the Storyboard bar"
+                 }
+             ]
 }
