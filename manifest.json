@@ -62,10 +62,12 @@
                                            "%LOCALAPPDATA%\\Programs\\DocForge Studio",
                                            "%LOCALAPPDATA%\\DocForge Studio"
                                        ],
-                     "latest_version":  "1.1.0",
-                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.1.0/DocForgeStudio_Setup_v1.1.0.exe",
-                     "sha256":  "b8c9604d670fa3505e7f5a1a89e0918849f031803f7ea46ffe852411843c2acf",
-                     "changelog":  "• New Client Editing Styles System (5. Client Styles tab + SQLite + 5 MCP tools) so users can create \u0026 reuse per-client styles with Antigravity\n• 1-Click Connect MCP now auto-installs the client-editing-styles Antigravity skill on any PC\n• Added 8 new documentary templates (tactical map pin, odometer date, waving flag pill, rolling number badge, silhouette scale comparison, trajectory range arc)\n• Added Music Volume slider (0-100%) and BGM track selector in the Storyboard bar"
+                     "github_repo":  "jamesmollik360-arch/docforge-studio",
+                     "asset_pattern":  "DocForgeStudio_Setup_v*.exe",
+                     "latest_version":  "1.2.0",
+                     "download_url":  "https://github.com/jamesmollik360-arch/docforge-studio/releases/download/v1.2.0/DocForgeStudio_Setup_v1.2.0.exe",
+                     "sha256":  "888a343c8eaa0c70f69148d2b99e09c655c3f340474a09792862f51a6af00819",
+                     "changelog":  "• Phase 1 \u0026 2 Footage Accuracy Engine: Local ONNX CLIP ViT-B/32 visual relevance scoring ($0 cloud credits), Match Score badges, and 1-click \u0027Next Best Match\u0027 swapper in Storyboard UI\n• Added Pexels 1080p Video/Photo API, Smart Source Routing (entity vs generic), 3-tier query fallback, YouTube transcript-guided moment finder, 3-frame strip quality gate, and visual Contact Sheet generator\n• Includes Client Editing Styles library, Music Volume slider, 19 motion-graphics templates, and 25 Antigravity MCP tools"
                  }
              ]
 }
