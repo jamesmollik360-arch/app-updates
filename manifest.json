@@ -64,10 +64,10 @@
                                        ],
                      "github_repo":  "jamesmollik360-arch/docforge-studio",
                      "asset_pattern":  "DocForgeStudio_Setup_v*.exe",
-                     "latest_version":  "1.2.0",
-                     "download_url":  "https://github.com/jamesmollik360-arch/docforge-studio/releases/download/v1.2.0/DocForgeStudio_Setup_v1.2.0.exe",
-                     "sha256":  "888a343c8eaa0c70f69148d2b99e09c655c3f340474a09792862f51a6af00819",
-                     "changelog":  "• Phase 1 \u0026 2 Footage Accuracy Engine: Local ONNX CLIP ViT-B/32 visual relevance scoring ($0 cloud credits), Match Score badges, and 1-click \u0027Next Best Match\u0027 swapper in Storyboard UI\n• Added Pexels 1080p Video/Photo API, Smart Source Routing (entity vs generic), 3-tier query fallback, YouTube transcript-guided moment finder, 3-frame strip quality gate, and visual Contact Sheet generator\n• Includes Client Editing Styles library, Music Volume slider, 19 motion-graphics templates, and 25 Antigravity MCP tools"
+                     "latest_version":  "1.3.0",
+                     "download_url":  "https://github.com/jamesmollik360-arch/docforge-studio/releases/download/v1.3.0/DocForgeStudio_Setup_v1.3.0.exe",
+                     "sha256":  "b7a388369f80a0aa0a297220209fa8b1bfae2a5fbdb1144d9e8a96a8bf761497",
+                     "changelog":  "• Ultra-Low-Quota Engine (60-80% fewer AI turns): 1-call `auto_source_chapter` batch sourcer, Shared Cross-Project Local B-Roll Library with instant ONNX CLIP search, `auto_fix_low_match_beats`, and compact 1280px Contact Sheets\n• Fixed FFmpeg concat-\u003exfade timebase mismatch when mixing hard cuts and fades in Hybrid Arc QSV renders\n• Includes Phase 1 \u0026 2 Footage Accuracy Engine (ONNX CLIP visual scoring, Pexels API, YouTube caption moment finder, 3-frame quality gate), Client Editing Styles, Music Volume slider, and 29 Antigravity MCP tools"
                  }
              ]
 }
