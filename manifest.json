@@ -32,11 +32,11 @@
         "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
         "%LOCALAPPDATA%\\AshClipperPro"
       ],
-      "latest_version": "3.2.0",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v3.2.0/Ash_Clipper_Pro_Setup_v3.2.0.exe",
-      "sha256": "589841e2372b3a9e543882edc8a119410bae76a3a4a07c85e71541335c7a9b19",
+      "latest_version": "3.2.1",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v3.2.1/Ash_Clipper_Pro_Setup_v3.2.1.exe",
+      "sha256": "618ac9501183e3a2327f07298f32f5956f51d336b6ed1567c578647c8cc93629",
       "changelog": "Hotfix v2.2.1: Cuts Gemini token burn ~80% with thinking_level (low/minimal) + max_output_tokens caps, fixes Gemini 3.8 Flash / Flash-Lite pricing & VAT spend readout, enforces downward-only fallback cascade + hard Daily Spend Limit guard, skips redundant Intro Guard LLM calls, and fixes blank Story Director Mode dropdown.",
-      "release_notes": "v3.2.0: 1-Click Antigravity CLI (agy) Browser Sign-In & Auto-Install in Settings, Windows %LOCALAPPDATA%\\agy\\bin binary discovery fix, instant zero-quota agy login --status check, accurate non-auth error reporting, and 1-click Sign Out / Switch Account."
+      "release_notes": "v3.2.1: Hotfix for Antigravity CLI (agy) stream-json protocol \u2014 switched stdin NDJSON envelope to event='user' with message.content, fixed event-keyed init/step_update/result NDJSON output parser, and added AGY_ERROR/quota Resets-in error classification with clean Ollama/Gemini fallback."
     },
     {
       "id": "ash_upwork_job_hunter",
