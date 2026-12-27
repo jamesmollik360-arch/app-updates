@@ -32,11 +32,11 @@
         "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
         "%LOCALAPPDATA%\\AshClipperPro"
       ],
-      "latest_version": "3.2.1",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v3.2.1/Ash_Clipper_Pro_Setup_v3.2.1.exe",
-      "sha256": "618ac9501183e3a2327f07298f32f5956f51d336b6ed1567c578647c8cc93629",
+      "latest_version": "3.2.2",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v3.2.2/Ash_Clipper_Pro_Setup_v3.2.2.exe",
+      "sha256": "e8daf305e49e04cbd151d5e75daccac32e6c4e38870a580887b32134d24dd67b",
       "changelog": "Hotfix v2.2.1: Cuts Gemini token burn ~80% with thinking_level (low/minimal) + max_output_tokens caps, fixes Gemini 3.8 Flash / Flash-Lite pricing & VAT spend readout, enforces downward-only fallback cascade + hard Daily Spend Limit guard, skips redundant Intro Guard LLM calls, and fixes blank Story Director Mode dropdown.",
-      "release_notes": "v3.2.1: Hotfix for Antigravity CLI (agy) stream-json protocol \u2014 switched stdin NDJSON envelope to event='user' with message.content, fixed event-keyed init/step_update/result NDJSON output parser, and added AGY_ERROR/quota Resets-in error classification with clean Ollama/Gemini fallback."
+      "release_notes": "v3.2.2: Hotfix for unrendered clips (#157-#159) \u2014 fixed speaker_turns dict unpacking crash in core/reframer.py, hardened h264_qsv (nv12) -> libx264 automatic fallback with FFmpeg stderr logging, added strict post-render verification, render_failed status + render_error tracking, and 1-click Retry Render (+ Safe CPU) in Review Queue."
     },
     {
       "id": "ash_upwork_job_hunter",
