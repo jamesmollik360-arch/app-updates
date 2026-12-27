@@ -32,11 +32,11 @@
         "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
         "%LOCALAPPDATA%\\AshClipperPro"
       ],
-      "latest_version": "2.3.0",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.3.0/Ash_Clipper_Pro_Setup_v2.3.0.exe",
-      "sha256": "c6e48009cf5504bc50c40ed70bc729fdd8db0756e1a482ab99846288c4427e36",
+      "latest_version": "3.0.0",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v3.0.0/Ash_Clipper_Pro_Setup_v3.0.0.exe",
+      "sha256": "6fa51cf7bfb1cef7db88bd63d7605cd9c8756e38f9cd44d0f74794c39794156e",
       "changelog": "Hotfix v2.2.1: Cuts Gemini token burn ~80% with thinking_level (low/minimal) + max_output_tokens caps, fixes Gemini 3.8 Flash / Flash-Lite pricing & VAT spend readout, enforces downward-only fallback cascade + hard Daily Spend Limit guard, skips redundant Intro Guard LLM calls, and fixes blank Story Director Mode dropdown.",
-      "release_notes": "v2.3.0: Dynamic Clip Duration Engine - Smart Select (Auto 15s-3:00) & User Preference (15s-3:00 slider with quick-jump chips), unlocked 60s pipeline caps, proportional Auto B-Roll cue scaling, synchronized Settings/VOD Clipper controls, Review Queue duration/mode badges, and MCP support."
+      "release_notes": "v3.0.0: Wide Fit blurred-background framing mode, smarter multi-person shot classifier (strict 2-up split only when earned), shot-aware & face-safe 50/50 B-roll placement (zero auto full-screen cutaways), Two-Tier Context B-roll accuracy with negative exclude_terms & Vision LLM contrast rejection, and updated Editing Room & MCP controls."
     },
     {
       "id": "ash_upwork_job_hunter",
