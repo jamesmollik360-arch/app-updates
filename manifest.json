@@ -65,10 +65,10 @@
       ],
       "github_repo": "jamesmollik360-arch/app-updates",
       "asset_pattern": "DocForgeStudio_Setup_v*.exe",
-      "latest_version": "1.4.2",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.4.2/DocForgeStudio_Setup_v1.4.2.exe",
-      "sha256": "602661570eb253ab7cf5e2c5c1437513d2f02a0ae7cfdc3d9a940d8694446527",
-      "changelog": "• NVIDIA RTX 3060 / Universal GPU Optimization: Automatic NVIDIA NVENC (h264_nvenc), Intel Arc QSV, and AMD AMF hardware video encoding across rendering, slicing, and logo cleaning, plus CUDA float16 Faster-Whisper and GPU-aware ONNX CLIP\n• Strict Antigravity Agent Routing & Revision Fix Pack: Added get_chapter_beats, get_project_transcript, and delete_beat MCP tools (34 total), strict HARD PROHIBITIONS + User-Fix Playbook, and auto-installed docforge-studio Antigravity skill\n• Includes Maximum Human-Like Footage Accuracy Engine (Local Ollama VLM Visual Judge, YouTube Storyboard Visual Scanner, Openverse editorial photos, Seamless Corner Logo Removal, 1-call auto_source_chapter, and Shared Local B-Roll Library)"
+      "latest_version": "1.5.0",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.5.0/DocForgeStudio_Setup_v1.5.0.exe",
+      "sha256": "02aefc682f97804fadb704599ceae0c12cfea7588e9211210efb2e22e07bb4eb",
+      "changelog": "• New Pelagium Deep-Science Style & 7 Glowing Documentary Templates (_tpl_glow_depth_chart, _tpl_glow_anatomy_scale, _tpl_dive_arc_profile, _tpl_radial_timer, _tpl_sonar_rings, _tpl_pressure_box, _tpl_cutout_swim) + two-tone Archivo Black text & marine-snow particles on _tpl_media_cut (30 templates total)\n• Fixed 3 critical bugs: Whisper CUDA->CPU safe fallback (fixes cublas64_12.dll crash on RTX PCs), real standalone 22.6 MB yt-dlp.exe (fixes YouTube tools on all PCs), and optional remove_silences + configurable vignette\n• Added per-beat custom SFX placement + 7 new documentary SFX + sidechain auto-ducking (-14 LUFS) + export_credits MCP tool (35 tools) + automatic skill install to Claude Code (~/.claude/skills/) & Antigravity with mandatory Reference Video -> create_style rule"
     }
   ]
 }
