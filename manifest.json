@@ -36,7 +36,7 @@
       "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v3.2.2/Ash_Clipper_Pro_Setup_v3.2.2.exe",
       "sha256": "e8daf305e49e04cbd151d5e75daccac32e6c4e38870a580887b32134d24dd67b",
       "changelog": "Hotfix v2.2.1: Cuts Gemini token burn ~80% with thinking_level (low/minimal) + max_output_tokens caps, fixes Gemini 3.8 Flash / Flash-Lite pricing & VAT spend readout, enforces downward-only fallback cascade + hard Daily Spend Limit guard, skips redundant Intro Guard LLM calls, and fixes blank Story Director Mode dropdown.",
-      "release_notes": "v3.2.2: Hotfix for unrendered clips (#157-#159) \u2014 fixed speaker_turns dict unpacking crash in core/reframer.py, hardened h264_qsv (nv12) -> libx264 automatic fallback with FFmpeg stderr logging, added strict post-render verification, render_failed status + render_error tracking, and 1-click Retry Render (+ Safe CPU) in Review Queue."
+      "release_notes": "v3.2.2: Hotfix for unrendered clips (#157-#159) — fixed speaker_turns dict unpacking crash in core/reframer.py, hardened h264_qsv (nv12) -> libx264 automatic fallback with FFmpeg stderr logging, added strict post-render verification, render_failed status + render_error tracking, and 1-click Retry Render (+ Safe CPU) in Review Queue."
     },
     {
       "id": "ash_upwork_job_hunter",
@@ -51,7 +51,7 @@
       "latest_version": "1.10.0",
       "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.10.0/AshUpworkJobHunter_Setup_v1.10.0.exe",
       "sha256": "352185f34b6425a7970dc118d0fc056fd6b0250004abdcaadaf24f221de4b869",
-      "changelog": "\u2022 Full untruncated Upwork job descriptions (auto-retry & on-demand Fetch Full Post, zero CSS/sync clipping, and rescue payload fix)\n\u2022 Full Date + Time (BD) displayed on every job card, Job Details header, Applied/Saved, and Rejected Log across Desktop & Mobile\n\u2022 Highlighted Documentary & SaaS Video categories (Gemini + title-first deterministic fallback + backfill) with filter pills and typo-tolerant search\n\u2022 Fixed broken Desktop & Mobile/Android Settings UI layouts and topbar spacing"
+      "changelog": "• Full untruncated Upwork job descriptions (auto-retry & on-demand Fetch Full Post, zero CSS/sync clipping, and rescue payload fix)\n• Full Date + Time (BD) displayed on every job card, Job Details header, Applied/Saved, and Rejected Log across Desktop & Mobile\n• Highlighted Documentary & SaaS Video categories (Gemini + title-first deterministic fallback + backfill) with filter pills and typo-tolerant search\n• Fixed broken Desktop & Mobile/Android Settings UI layouts and topbar spacing"
     },
     {
       "id": "docforge_studio",
@@ -63,12 +63,12 @@
         "%LOCALAPPDATA%\\Programs\\DocForge Studio",
         "%LOCALAPPDATA%\\DocForge Studio"
       ],
-      "github_repo": "jamesmollik360-arch/docforge-studio",
+      "github_repo": "jamesmollik360-arch/app-updates",
       "asset_pattern": "DocForgeStudio_Setup_v*.exe",
-      "latest_version": "1.4.1",
-      "download_url": "https://github.com/jamesmollik360-arch/docforge-studio/releases/download/v1.4.1/DocForgeStudio_Setup_v1.4.1.exe",
-      "sha256": "f949297dfa17f80198347dff79d9790b3a80895cfc014ed256b228639d18932b",
-      "changelog": "\u2022 Strict Antigravity Agent Routing & Revision Fix Pack: Added `get_chapter_beats`, `get_project_transcript`, and `delete_beat` MCP tools (34 total), strict HARD PROHIBITIONS + User-Fix Playbook in MCP_INSTRUCTIONS.md, and auto-installed `docforge-studio` Antigravity skill (prevents Antigravity from drifting into raw HyperFrames/FFmpeg)\n\u2022 Includes v1.4.0 Maximum Human-Like Footage Accuracy Engine (Local Ollama VLM Visual Judge, YouTube Storyboard Visual Scanner, Openverse editorial photos, Seamless Corner Logo Removal, 1-call `auto_source_chapter`, and Shared Local B-Roll Library)"
+      "latest_version": "1.4.2",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.4.2/DocForgeStudio_Setup_v1.4.2.exe",
+      "sha256": "602661570eb253ab7cf5e2c5c1437513d2f02a0ae7cfdc3d9a940d8694446527",
+      "changelog": "• NVIDIA RTX 3060 / Universal GPU Optimization: Automatic NVIDIA NVENC (h264_nvenc), Intel Arc QSV, and AMD AMF hardware video encoding across rendering, slicing, and logo cleaning, plus CUDA float16 Faster-Whisper and GPU-aware ONNX CLIP\n• Strict Antigravity Agent Routing & Revision Fix Pack: Added get_chapter_beats, get_project_transcript, and delete_beat MCP tools (34 total), strict HARD PROHIBITIONS + User-Fix Playbook, and auto-installed docforge-studio Antigravity skill\n• Includes Maximum Human-Like Footage Accuracy Engine (Local Ollama VLM Visual Judge, YouTube Storyboard Visual Scanner, Openverse editorial photos, Seamless Corner Logo Removal, 1-call auto_source_chapter, and Shared Local B-Roll Library)"
     }
   ]
 }
