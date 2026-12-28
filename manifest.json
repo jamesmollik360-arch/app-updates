@@ -32,11 +32,11 @@
         "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
         "%LOCALAPPDATA%\\AshClipperPro"
       ],
-      "latest_version": "3.2.2",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v3.2.2/Ash_Clipper_Pro_Setup_v3.2.2.exe",
-      "sha256": "e8daf305e49e04cbd151d5e75daccac32e6c4e38870a580887b32134d24dd67b",
+      "latest_version": "3.2.3",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v3.2.3/Ash_Clipper_Pro_Setup_v3.2.3.exe",
+      "sha256": "c8cf5f44ee03c226a70d064ac2c8e97eaea54fce6282e22b20040c5775c41e18",
       "changelog": "Hotfix v2.2.1: Cuts Gemini token burn ~80% with thinking_level (low/minimal) + max_output_tokens caps, fixes Gemini 3.8 Flash / Flash-Lite pricing & VAT spend readout, enforces downward-only fallback cascade + hard Daily Spend Limit guard, skips redundant Intro Guard LLM calls, and fixes blank Story Director Mode dropdown.",
-      "release_notes": "v3.2.2: Hotfix for unrendered clips (#157-#159) — fixed speaker_turns dict unpacking crash in core/reframer.py, hardened h264_qsv (nv12) -> libx264 automatic fallback with FFmpeg stderr logging, added strict post-render verification, render_failed status + render_error tracking, and 1-click Retry Render (+ Safe CPU) in Review Queue."
+      "release_notes": "Hotfix v3.2.3: Fixed render failure across all PCs (missing force_cpu_encoder parameter in Stage 3 mux/rerender/reframe) and eliminated A/V speed/sync drift (sample-exact hybrid seek in Stage 1 audio, zero-B-frame CFR Stage 2A beats, and native FPS lock in Stage 3 compositor)."
     },
     {
       "id": "ash_upwork_job_hunter",
