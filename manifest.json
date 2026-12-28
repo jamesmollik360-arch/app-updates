@@ -65,10 +65,10 @@
       ],
       "github_repo": "jamesmollik360-arch/app-updates",
       "asset_pattern": "DocForgeStudio_Setup_v*.exe",
-      "latest_version": "1.5.0",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.5.0/DocForgeStudio_Setup_v1.5.0.exe",
-      "sha256": "02aefc682f97804fadb704599ceae0c12cfea7588e9211210efb2e22e07bb4eb",
-      "changelog": "• New Pelagium Deep-Science Style & 7 Glowing Documentary Templates (_tpl_glow_depth_chart, _tpl_glow_anatomy_scale, _tpl_dive_arc_profile, _tpl_radial_timer, _tpl_sonar_rings, _tpl_pressure_box, _tpl_cutout_swim) + two-tone Archivo Black text & marine-snow particles on _tpl_media_cut (30 templates total)\n• Fixed 3 critical bugs: Whisper CUDA->CPU safe fallback (fixes cublas64_12.dll crash on RTX PCs), real standalone 22.6 MB yt-dlp.exe (fixes YouTube tools on all PCs), and optional remove_silences + configurable vignette\n• Added per-beat custom SFX placement + 7 new documentary SFX + sidechain auto-ducking (-14 LUFS) + export_credits MCP tool (35 tools) + automatic skill install to Claude Code (~/.claude/skills/) & Antigravity with mandatory Reference Video -> create_style rule"
+      "latest_version": "1.7.0",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.7.0/DocForgeStudio_Setup_v1.7.0.exe",
+      "sha256": "0633366a9e834628e4d7d624eecb2e61a061fbb936fba75dd4c80a6aae971b21",
+      "changelog": "• Easy for any AI agent: next_step names the one thing to do now and continues where another agent stopped; check_setup gets a new PC ready; long voice-overs are cut into chapters automatically\n• Far less AI credit use: DocForge drafts the whole shot list from the voice, the agent only sends corrections, and only changed shots are drawn again\n• Accurate footage: every clip is looked at before use (right subject, no logos or foreign words, never twice), with review sheets and automatic replacement\n• Styles are enforced, tested, can have their own animations, fonts and sounds, and can be shared as one file\n• New: slow motion, freeze, footage sound, split screens, layers, music sections, smooth chapter joins, 8 transitions, captions and subtitles, vertical, square and 4K, colour matching\n• Restart your AI agent after updating so it sees the new tools"
     }
   ]
 }
