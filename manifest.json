@@ -21,6 +21,25 @@
       "changelog": "VoxCPM2 throughput optimization: cached build_prompt_cache per (voice_id, mtime), 420-char sentence chunking (2-3 chunks vs 7), Quality/Speed steps selector (6/8/10), retry_badcase cap + retry warnings, verified bfloat16 + TF32 logging, and optional Experimental GPU Acceleration (triton-windows + torch.compile) with safe fallback."
     },
     {
+      "id": "ashvoice_worker",
+      "name": "AshVoice Worker",
+      "exe_name": "AshVoiceWorker.exe",
+      "inno_app_id": "{8F4E2D19-5C73-4A9E-B210-4D6A8E3C9F12}_is1",
+      "default_paths": [
+        "%ProgramFiles%\\AshVoice Worker",
+        "%LOCALAPPDATA%\\Programs\\AshVoice Worker",
+        "%LOCALAPPDATA%\\AshVoice Worker",
+        "%ProgramFiles%\\AshVoiceWorker",
+        "%LOCALAPPDATA%\\Programs\\AshVoiceWorker"
+      ],
+      "github_repo": "jamesmollik360-arch/app-updates",
+      "asset_pattern": "AshVoiceWorker_Setup_v*.exe",
+      "latest_version": "1.0.1",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/ashvoiceworker-v1.0.1/AshVoiceWorker_Setup_v1.0.1.exe",
+      "sha256": "e5c58bf1fde070bc481b8baf9876298735d6dc1c0aca96189fa1e428cb7e2ea1",
+      "changelog": "• Bundled VoxCPM2 low-RAM streaming meta-device GPU loader (prevents Windows CPU commit / alloc_cpu.cpp crashes on Arc & NVIDIA PCs)\n• Cached speaker prompt (build_prompt_cache), 420-char sentence chunking, 8 GB NVIDIA bfloat16 + 2,048-slot KV cache, and no per-chunk empty_cache stalls\n• Permanent Windows uv os error 448 (untrusted mount point) fix with UV_DATA_DIR redirect & minor-version junction self-heal\n• Added AshVoice Worker to AppUpdateHelper for 1-click updates"
+    },
+    {
       "id": "ashclipper_pro",
       "name": "AshClipperPro",
       "exe_name": "AshClipperPro.exe",
