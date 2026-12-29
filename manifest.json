@@ -84,10 +84,10 @@
       ],
       "github_repo": "jamesmollik360-arch/app-updates",
       "asset_pattern": "DocForgeStudio_Setup_v*.exe",
-      "latest_version": "1.7.0",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.7.0/DocForgeStudio_Setup_v1.7.0.exe",
-      "sha256": "0633366a9e834628e4d7d624eecb2e61a061fbb936fba75dd4c80a6aae971b21",
-      "changelog": "• Easy for any AI agent: next_step names the one thing to do now and continues where another agent stopped; check_setup gets a new PC ready; long voice-overs are cut into chapters automatically\n• Far less AI credit use: DocForge drafts the whole shot list from the voice, the agent only sends corrections, and only changed shots are drawn again\n• Accurate footage: every clip is looked at before use (right subject, no logos or foreign words, never twice), with review sheets and automatic replacement\n• Styles are enforced, tested, can have their own animations, fonts and sounds, and can be shared as one file\n• New: slow motion, freeze, footage sound, split screens, layers, music sections, smooth chapter joins, 8 transitions, captions and subtitles, vertical, square and 4K, colour matching\n• Restart your AI agent after updating so it sees the new tools"
+      "latest_version": "1.8.0",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.8.0/DocForgeStudio_Setup_v1.8.0.exe",
+      "sha256": "c1c123b40d0030b6187d37647fcbf16c30a7012ad5a479f0c0369aee60351363",
+      "changelog": "• Much more accurate footage: a second judge checks subject, action and place of every clip, and tells similar animals and models apart\n• Installs by itself: its model (3 GB) downloads in the background on first start; needs a graphics card with about 4 GB of free memory\n• More sources chosen by topic: DVIDS (military), NASA (space), Internet Archive (history); YouTube is always searched, now deeper\n• Shots without fitting footage are reported instead of filled with a wrong clip\n• Finding footage takes longer than before\n• Restart your AI agent after updating so it sees the changes"
     }
   ]
 }
