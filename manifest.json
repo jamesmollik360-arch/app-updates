@@ -34,10 +34,10 @@
       ],
       "github_repo": "jamesmollik360-arch/app-updates",
       "asset_pattern": "AshVoiceWorker_Setup_v*.exe",
-      "latest_version": "1.0.1",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/ashvoiceworker-v1.0.1/AshVoiceWorker_Setup_v1.0.1.exe",
-      "sha256": "e5c58bf1fde070bc481b8baf9876298735d6dc1c0aca96189fa1e428cb7e2ea1",
-      "changelog": "• Bundled VoxCPM2 low-RAM streaming meta-device GPU loader (prevents Windows CPU commit / alloc_cpu.cpp crashes on Arc & NVIDIA PCs)\n• Cached speaker prompt (build_prompt_cache), 420-char sentence chunking, 8 GB NVIDIA bfloat16 + 2,048-slot KV cache, and no per-chunk empty_cache stalls\n• Permanent Windows uv os error 448 (untrusted mount point) fix with UV_DATA_DIR redirect & minor-version junction self-heal\n• Added AshVoice Worker to AppUpdateHelper for 1-click updates"
+      "latest_version": "1.0.2",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/ashvoiceworker-v1.0.2/AshVoiceWorker_Setup_v1.0.2.exe",
+      "sha256": "5d6ac9c293a9b1fb9e1de038440d9e974c17edd061118c6e82022d5e74897eb9",
+      "changelog": "• Changed default FastAPI port from 8000 to 8010 with one-time migration (port_migrated_8010) for existing configs\n• Added Port selector (1024–65535) in Configuration panel with dynamic FastAPI status pill and pre-launch port-busy check\n• Masked API Key by default (Show toggle) and redacted both API Key and Cloudflare Tunnel Token from live logs\n• Upgrade-safe Inno Setup installer (CloseApplications=force + clean taskkill of AshVoiceWorker.exe) preserving user configs, Data, venv, and VoxCPM2 weights"
     },
     {
       "id": "ashclipper_pro",
