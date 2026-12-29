@@ -84,10 +84,10 @@
       ],
       "github_repo": "jamesmollik360-arch/app-updates",
       "asset_pattern": "DocForgeStudio_Setup_v*.exe",
-      "latest_version": "1.8.0",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.8.0/DocForgeStudio_Setup_v1.8.0.exe",
-      "sha256": "c1c123b40d0030b6187d37647fcbf16c30a7012ad5a479f0c0369aee60351363",
-      "changelog": "• Much more accurate footage: a second judge checks subject, action and place of every clip, and tells similar animals and models apart\n• Installs by itself: its model (3 GB) downloads in the background on first start; needs a graphics card with about 4 GB of free memory\n• More sources chosen by topic: DVIDS (military), NASA (space), Internet Archive (history); YouTube is always searched, now deeper\n• Shots without fitting footage are reported instead of filled with a wrong clip\n• Finding footage takes longer than before\n• Restart your AI agent after updating so it sees the changes"
+      "latest_version": "1.9.0",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.9.0/DocForgeStudio_Setup_v1.9.0.exe",
+      "sha256": "4bfac6d25be4c1f69f0daf2131afbd12f7899d543f06e71d245bce6ef82a920c",
+      "changelog": "• Makes its own music (7 moods) and 39 sounds; your own music files still come first, and videos are no longer silent without them\n• Circles, frames and name tags that find something in the footage and stay on it while it moves\n• Shaky clips can be steadied\n• \"Um\" and \"uh\" can be cut out of a recorded voice, only when you ask for it\n• 6 new transitions\n• Restart your AI agent after updating so it sees the changes"
     }
   ]
 }
