@@ -34,10 +34,10 @@
                                        ],
                      "github_repo":  "jamesmollik360-arch/app-updates",
                      "asset_pattern":  "AshVoiceWorker_Setup_v*.exe",
-                     "latest_version":  "1.0.6",
-                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/ashvoiceworker-v1.0.6/AshVoiceWorker_Setup_v1.0.6.exe",
-                     "sha256":  "86a7777c3c014142296180732b807701d62eebcb403d6ef3839a18811661f04e",
-                     "changelog":  "- Fixed Start Worker button bug on RTX 5060 / CUDA GPUs caused by stray setup log call inside is_worker_ready()\n- Added Windows OSError guard on stderr capture so long-running workers never fail with [Errno 22] Invalid argument\n- Added visible error logging inside Start/Stop Worker button handler\n- Includes full RTX 5060 8 GB low-VRAM mode (CUDA 12.8 Blackwell, 15-min idle VRAM release) and RTX 3060 12 GB speedups"
+                     "latest_version":  "1.0.7",
+                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/ashvoiceworker-v1.0.7/AshVoiceWorker_Setup_v1.0.7.exe",
+                     "sha256":  "8b6ff2fe91a94ecd6565fe6c679b335fd0fd7725941ebb5cf20cae1e61b44efe",
+                     "changelog":  "- Fixed RTX 5060 (Blackwell CUDA 12.8) 0xC0000005 access violation by removing unsupported Windows expandable_segments:True allocator flag and switching disk prompt cache to CPU-safe tensors (voxcpm_prompt_cache_cpu_v2.pt)\n- Added real GPU-level POST /api/cancel/{job_id} endpoint so clicking Cancel on the website immediately stops queued and active generations on the GPU\n- Fixed cosmetic red Cloudflare Tunnel Error pill during FastAPI startup warmup\n- Includes all RTX 5060 8 GB low-VRAM protections and RTX 3060 12 GB speedups"
                  },
                  {
                      "id":  "ashclipper_pro",
