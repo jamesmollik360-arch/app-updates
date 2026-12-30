@@ -84,10 +84,10 @@
       ],
       "github_repo": "jamesmollik360-arch/app-updates",
       "asset_pattern": "DocForgeStudio_Setup_v*.exe",
-      "latest_version": "1.9.0",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.9.0/DocForgeStudio_Setup_v1.9.0.exe",
-      "sha256": "4bfac6d25be4c1f69f0daf2131afbd12f7899d543f06e71d245bce6ef82a920c",
-      "changelog": "• Makes its own music (7 moods) and 39 sounds; your own music files still come first, and videos are no longer silent without them\n• Circles, frames and name tags that find something in the footage and stay on it while it moves\n• Shaky clips can be steadied\n• \"Um\" and \"uh\" can be cut out of a recorded voice, only when you ask for it\n• 6 new transitions\n• Restart your AI agent after updating so it sees the changes"
+      "latest_version": "1.10.0",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.10.0/DocForgeStudio_Setup_v1.10.0.exe",
+      "sha256": "3708eb4fbafb684455b9303c95281108720a3d2e0a097103332ef5bbcadf782c",
+      "changelog": "• New football style with its own special settings: finds the right match, goal and moment from only the script and the voice\n• Finds its own sources from the script, including photos from articles, and checks that the named person is visible\n• Interview clips with translated English subtitles\n• Fixed: exact depth on the depth counter, early warning when a clip is used again too soon, missing default music\n• Several DocForge copies share one vision model, so less memory is used\n• Restart your AI agent after updating so it sees the changes"
     }
   ]
 }
