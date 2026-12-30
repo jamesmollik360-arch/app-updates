@@ -84,10 +84,10 @@
       ],
       "github_repo": "jamesmollik360-arch/app-updates",
       "asset_pattern": "DocForgeStudio_Setup_v*.exe",
-      "latest_version": "1.10.0",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.10.0/DocForgeStudio_Setup_v1.10.0.exe",
-      "sha256": "3708eb4fbafb684455b9303c95281108720a3d2e0a097103332ef5bbcadf782c",
-      "changelog": "• New football style with its own special settings: finds the right match, goal and moment from only the script and the voice\n• Finds its own sources from the script, including photos from articles, and checks that the named person is visible\n• Interview clips with translated English subtitles\n• Fixed: exact depth on the depth counter, early warning when a clip is used again too soon, missing default music\n• Several DocForge copies share one vision model, so less memory is used\n• Restart your AI agent after updating so it sees the changes"
+      "latest_version": "1.10.1",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.10.1/DocForgeStudio_Setup_v1.10.1.exe",
+      "sha256": "4d930b6cab140486910275efe35c860350462347144c6c0851ab175ae4adf989",
+      "changelog": "• Fixed: the window could freeze (Not Responding) right after opening\n• New football style with its own special settings: finds the right match, goal and moment from only the script and the voice\n• Finds its own sources from the script, including photos from articles, and checks that the named person is visible\n• Interview clips with translated English subtitles\n• Fixed: exact depth on the depth counter, early warning when a clip is used again too soon, missing default music\n• Several DocForge copies share one vision model, so less memory is used\n• Restart your AI agent after updating so it sees the changes"
     }
   ]
 }
