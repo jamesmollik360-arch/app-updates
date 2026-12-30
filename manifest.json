@@ -34,10 +34,10 @@
                                        ],
                      "github_repo":  "jamesmollik360-arch/app-updates",
                      "asset_pattern":  "AshVoiceWorker_Setup_v*.exe",
-                     "latest_version":  "1.0.5",
-                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/ashvoiceworker-v1.0.5/AshVoiceWorker_Setup_v1.0.5.exe",
-                     "sha256":  "e75021faafeafcc54dd71c6cea12835eef736d472713dde1b439bee7231005c5",
-                     "changelog":  "• Automatic 8 GB RTX 5060 (Blackwell sm_120) optimization: expandable CUDA allocator, 380-char low-VRAM chunking, pre-chunk free-VRAM guard, lean prompt cache, and automatic 15-minute idle VRAM release\n• Automatic \u003e=11 GB NVIDIA GPU acceleration (RTX 3060 12 GB / 5060 Ti 16 GB): one-time triton-windows install + single-thread pinned CUDA Graphs (torch.compile) with safe eager fallback\n• Added /api/pronunciations GET/PUT endpoints for shared Team Pronunciation Dictionary sync\n• Keeps 1-pass Studio Dialogue mastering, in-memory FFmpeg MP3 piping, disk-persisted speaker latents, and startup VRAM pre-warming"
+                     "latest_version":  "1.0.6",
+                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/ashvoiceworker-v1.0.6/AshVoiceWorker_Setup_v1.0.6.exe",
+                     "sha256":  "86a7777c3c014142296180732b807701d62eebcb403d6ef3839a18811661f04e",
+                     "changelog":  "- Fixed Start Worker button bug on RTX 5060 / CUDA GPUs caused by stray setup log call inside is_worker_ready()\n- Added Windows OSError guard on stderr capture so long-running workers never fail with [Errno 22] Invalid argument\n- Added visible error logging inside Start/Stop Worker button handler\n- Includes full RTX 5060 8 GB low-VRAM mode (CUDA 12.8 Blackwell, 15-min idle VRAM release) and RTX 3060 12 GB speedups"
                  },
                  {
                      "id":  "ashclipper_pro",
