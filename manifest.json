@@ -1,93 +1,93 @@
 {
-  "updater": {
-    "version": "1.0.1",
-    "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/appupdatehelper-v1.0.1/AppUpdateHelper_Setup_v1.0.1.exe",
-    "sha256": "e1aca974fb85d19cf90e7b2b884fe2a73feae1f84d79b512f167403468c89446"
-  },
-  "apps": [
-    {
-      "id": "ashvoice_studio",
-      "name": "AshVoice Studio",
-      "exe_name": "AshVoiceStudio.exe",
-      "inno_app_id": "{C3A9B1E4-7D28-4B16-A5F2-91E40C8B3D77}_is1",
-      "default_paths": [
-        "%ProgramFiles%\\AshVoice Studio",
-        "%LOCALAPPDATA%\\AshVoice Studio",
-        "%LOCALAPPDATA%\\Programs\\AshVoice Studio"
-      ],
-      "latest_version": "2.0.5",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.0.5/AshVoiceStudio_Setup_v2.0.5.exe",
-      "sha256": "437d099ebb9c7498ac9e817a99aab35ae20b194a47491baf7f48afaa2a1d2838",
-      "changelog": "VoxCPM2 throughput optimization: cached build_prompt_cache per (voice_id, mtime), 420-char sentence chunking (2-3 chunks vs 7), Quality/Speed steps selector (6/8/10), retry_badcase cap + retry warnings, verified bfloat16 + TF32 logging, and optional Experimental GPU Acceleration (triton-windows + torch.compile) with safe fallback."
-    },
-    {
-      "id": "ashvoice_worker",
-      "name": "AshVoice Worker",
-      "exe_name": "AshVoiceWorker.exe",
-      "inno_app_id": "{8F4E2D19-5C73-4A9E-B210-4D6A8E3C9F12}_is1",
-      "default_paths": [
-        "%ProgramFiles%\\AshVoice Worker",
-        "%LOCALAPPDATA%\\Programs\\AshVoice Worker",
-        "%LOCALAPPDATA%\\AshVoice Worker",
-        "%ProgramFiles%\\AshVoiceWorker",
-        "%LOCALAPPDATA%\\Programs\\AshVoiceWorker"
-      ],
-      "github_repo": "jamesmollik360-arch/app-updates",
-      "asset_pattern": "AshVoiceWorker_Setup_v*.exe",
-      "latest_version": "1.0.2",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/ashvoiceworker-v1.0.2/AshVoiceWorker_Setup_v1.0.2.exe",
-      "sha256": "5d6ac9c293a9b1fb9e1de038440d9e974c17edd061118c6e82022d5e74897eb9",
-      "changelog": "• Changed default FastAPI port from 8000 to 8010 with one-time migration (port_migrated_8010) for existing configs\n• Added Port selector (1024–65535) in Configuration panel with dynamic FastAPI status pill and pre-launch port-busy check\n• Masked API Key by default (Show toggle) and redacted both API Key and Cloudflare Tunnel Token from live logs\n• Upgrade-safe Inno Setup installer (CloseApplications=force + clean taskkill of AshVoiceWorker.exe) preserving user configs, Data, venv, and VoxCPM2 weights"
-    },
-    {
-      "id": "ashclipper_pro",
-      "name": "AshClipperPro",
-      "exe_name": "AshClipperPro.exe",
-      "inno_app_id": "{8F9E3A1B-6C4D-4F21-9A77-2D4C9E5B1A02}_is1",
-      "default_paths": [
-        "%ProgramFiles%\\StreamClipper",
-        "%ProgramFiles%\\Ash Clipper Pro",
-        "%ProgramFiles%\\AshClipperPro",
-        "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
-        "%LOCALAPPDATA%\\AshClipperPro"
-      ],
-      "latest_version": "3.2.3",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/v3.2.3/Ash_Clipper_Pro_Setup_v3.2.3.exe",
-      "sha256": "c8cf5f44ee03c226a70d064ac2c8e97eaea54fce6282e22b20040c5775c41e18",
-      "changelog": "Hotfix v2.2.1: Cuts Gemini token burn ~80% with thinking_level (low/minimal) + max_output_tokens caps, fixes Gemini 3.8 Flash / Flash-Lite pricing & VAT spend readout, enforces downward-only fallback cascade + hard Daily Spend Limit guard, skips redundant Intro Guard LLM calls, and fixes blank Story Director Mode dropdown.",
-      "release_notes": "Hotfix v3.2.3: Fixed render failure across all PCs (missing force_cpu_encoder parameter in Stage 3 mux/rerender/reframe) and eliminated A/V speed/sync drift (sample-exact hybrid seek in Stage 1 audio, zero-B-frame CFR Stage 2A beats, and native FPS lock in Stage 3 compositor)."
-    },
-    {
-      "id": "ash_upwork_job_hunter",
-      "name": "Ash Upwork Job Hunter",
-      "exe_name": "AshUpworkJobHunter.exe",
-      "inno_app_id": "{B4E7F2A9-3C18-4D65-9E41-7A2F8B6C0D19}_is1",
-      "default_paths": [
-        "%ProgramFiles%\\Ash Upwork Job Hunter",
-        "%LOCALAPPDATA%\\Ash Upwork Job Hunter",
-        "%LOCALAPPDATA%\\Programs\\Ash Upwork Job Hunter"
-      ],
-      "latest_version": "1.10.0",
-      "download_url": "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.10.0/AshUpworkJobHunter_Setup_v1.10.0.exe",
-      "sha256": "352185f34b6425a7970dc118d0fc056fd6b0250004abdcaadaf24f221de4b869",
-      "changelog": "• Full untruncated Upwork job descriptions (auto-retry & on-demand Fetch Full Post, zero CSS/sync clipping, and rescue payload fix)\n• Full Date + Time (BD) displayed on every job card, Job Details header, Applied/Saved, and Rejected Log across Desktop & Mobile\n• Highlighted Documentary & SaaS Video categories (Gemini + title-first deterministic fallback + backfill) with filter pills and typo-tolerant search\n• Fixed broken Desktop & Mobile/Android Settings UI layouts and topbar spacing"
-    },
-    {
-      "id": "docforge_studio",
-      "name": "DocForge Studio",
-      "exe_name": "DocForgeStudio.exe",
-      "inno_app_id": "{D9F4A1C2-7E3B-4A88-9C51-6B2E8F4D1A07}_is1",
-      "default_paths": [
-        "%ProgramFiles%\\DocForge Studio",
-        "%LOCALAPPDATA%\\Programs\\DocForge Studio",
-        "%LOCALAPPDATA%\\DocForge Studio"
-      ],
-      "github_repo": "jamesmollik360-arch/app-updates",
-      "asset_pattern": "DocForgeStudio_Setup_v*.exe",
-      "latest_version": "1.10.1",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.10.1/DocForgeStudio_Setup_v1.10.1.exe",
-      "sha256": "4d930b6cab140486910275efe35c860350462347144c6c0851ab175ae4adf989",
-      "changelog": "• Fixed: the window could freeze (Not Responding) right after opening\n• New football style with its own special settings: finds the right match, goal and moment from only the script and the voice\n• Finds its own sources from the script, including photos from articles, and checks that the named person is visible\n• Interview clips with translated English subtitles\n• Fixed: exact depth on the depth counter, early warning when a clip is used again too soon, missing default music\n• Several DocForge copies share one vision model, so less memory is used\n• Restart your AI agent after updating so it sees the changes"
-    }
-  ]
+    "updater":  {
+                    "version":  "1.0.1",
+                    "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/appupdatehelper-v1.0.1/AppUpdateHelper_Setup_v1.0.1.exe",
+                    "sha256":  "e1aca974fb85d19cf90e7b2b884fe2a73feae1f84d79b512f167403468c89446"
+                },
+    "apps":  [
+                 {
+                     "id":  "ashvoice_studio",
+                     "name":  "AshVoice Studio",
+                     "exe_name":  "AshVoiceStudio.exe",
+                     "inno_app_id":  "{C3A9B1E4-7D28-4B16-A5F2-91E40C8B3D77}_is1",
+                     "default_paths":  [
+                                           "%ProgramFiles%\\AshVoice Studio",
+                                           "%LOCALAPPDATA%\\AshVoice Studio",
+                                           "%LOCALAPPDATA%\\Programs\\AshVoice Studio"
+                                       ],
+                     "latest_version":  "2.0.5",
+                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/v2.0.5/AshVoiceStudio_Setup_v2.0.5.exe",
+                     "sha256":  "437d099ebb9c7498ac9e817a99aab35ae20b194a47491baf7f48afaa2a1d2838",
+                     "changelog":  "VoxCPM2 throughput optimization: cached build_prompt_cache per (voice_id, mtime), 420-char sentence chunking (2-3 chunks vs 7), Quality/Speed steps selector (6/8/10), retry_badcase cap + retry warnings, verified bfloat16 + TF32 logging, and optional Experimental GPU Acceleration (triton-windows + torch.compile) with safe fallback."
+                 },
+                 {
+                     "id":  "ashvoice_worker",
+                     "name":  "AshVoice Worker",
+                     "exe_name":  "AshVoiceWorker.exe",
+                     "inno_app_id":  "{8F4E2D19-5C73-4A9E-B210-4D6A8E3C9F12}_is1",
+                     "default_paths":  [
+                                           "%ProgramFiles%\\AshVoice Worker",
+                                           "%LOCALAPPDATA%\\Programs\\AshVoice Worker",
+                                           "%LOCALAPPDATA%\\AshVoice Worker",
+                                           "%ProgramFiles%\\AshVoiceWorker",
+                                           "%LOCALAPPDATA%\\Programs\\AshVoiceWorker"
+                                       ],
+                     "github_repo":  "jamesmollik360-arch/app-updates",
+                     "asset_pattern":  "AshVoiceWorker_Setup_v*.exe",
+                     "latest_version":  "1.0.3",
+                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/ashvoiceworker-v1.0.3/AshVoiceWorker_Setup_v1.0.3.exe",
+                     "sha256":  "5e325c51b5078ec09704ae4fc57162ceb1d212df847f62d77e1d6d0164ef90ee",
+                     "changelog":  "• Added native MP3 (320 kbps) export support alongside lossless WAV (output_format=\"mp3\" default)\n• Added universal Voice Model sync endpoints (POST/PATCH/DELETE /api/voices + reference preview)\n• Added deterministic output_filename support (\u003cProject\u003e-\u003cCODE\u003e.mp3 / .wav) and uncapped script length\n• Updated /api/health metadata for web \u0026 admin MCP integration"
+                 },
+                 {
+                     "id":  "ashclipper_pro",
+                     "name":  "AshClipperPro",
+                     "exe_name":  "AshClipperPro.exe",
+                     "inno_app_id":  "{8F9E3A1B-6C4D-4F21-9A77-2D4C9E5B1A02}_is1",
+                     "default_paths":  [
+                                           "%ProgramFiles%\\StreamClipper",
+                                           "%ProgramFiles%\\Ash Clipper Pro",
+                                           "%ProgramFiles%\\AshClipperPro",
+                                           "%LOCALAPPDATA%\\Programs\\Ash Clipper Pro",
+                                           "%LOCALAPPDATA%\\AshClipperPro"
+                                       ],
+                     "latest_version":  "3.2.3",
+                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/v3.2.3/Ash_Clipper_Pro_Setup_v3.2.3.exe",
+                     "sha256":  "c8cf5f44ee03c226a70d064ac2c8e97eaea54fce6282e22b20040c5775c41e18",
+                     "changelog":  "Hotfix v2.2.1: Cuts Gemini token burn ~80% with thinking_level (low/minimal) + max_output_tokens caps, fixes Gemini 3.8 Flash / Flash-Lite pricing \u0026 VAT spend readout, enforces downward-only fallback cascade + hard Daily Spend Limit guard, skips redundant Intro Guard LLM calls, and fixes blank Story Director Mode dropdown.",
+                     "release_notes":  "Hotfix v3.2.3: Fixed render failure across all PCs (missing force_cpu_encoder parameter in Stage 3 mux/rerender/reframe) and eliminated A/V speed/sync drift (sample-exact hybrid seek in Stage 1 audio, zero-B-frame CFR Stage 2A beats, and native FPS lock in Stage 3 compositor)."
+                 },
+                 {
+                     "id":  "ash_upwork_job_hunter",
+                     "name":  "Ash Upwork Job Hunter",
+                     "exe_name":  "AshUpworkJobHunter.exe",
+                     "inno_app_id":  "{B4E7F2A9-3C18-4D65-9E41-7A2F8B6C0D19}_is1",
+                     "default_paths":  [
+                                           "%ProgramFiles%\\Ash Upwork Job Hunter",
+                                           "%LOCALAPPDATA%\\Ash Upwork Job Hunter",
+                                           "%LOCALAPPDATA%\\Programs\\Ash Upwork Job Hunter"
+                                       ],
+                     "latest_version":  "1.10.0",
+                     "download_url":  "https://github.com/jamesmollik360-arch/ash-upwork-job-hunter/releases/download/v1.10.0/AshUpworkJobHunter_Setup_v1.10.0.exe",
+                     "sha256":  "352185f34b6425a7970dc118d0fc056fd6b0250004abdcaadaf24f221de4b869",
+                     "changelog":  "• Full untruncated Upwork job descriptions (auto-retry \u0026 on-demand Fetch Full Post, zero CSS/sync clipping, and rescue payload fix)\n• Full Date + Time (BD) displayed on every job card, Job Details header, Applied/Saved, and Rejected Log across Desktop \u0026 Mobile\n• Highlighted Documentary \u0026 SaaS Video categories (Gemini + title-first deterministic fallback + backfill) with filter pills and typo-tolerant search\n• Fixed broken Desktop \u0026 Mobile/Android Settings UI layouts and topbar spacing"
+                 },
+                 {
+                     "id":  "docforge_studio",
+                     "name":  "DocForge Studio",
+                     "exe_name":  "DocForgeStudio.exe",
+                     "inno_app_id":  "{D9F4A1C2-7E3B-4A88-9C51-6B2E8F4D1A07}_is1",
+                     "default_paths":  [
+                                           "%ProgramFiles%\\DocForge Studio",
+                                           "%LOCALAPPDATA%\\Programs\\DocForge Studio",
+                                           "%LOCALAPPDATA%\\DocForge Studio"
+                                       ],
+                     "github_repo":  "jamesmollik360-arch/app-updates",
+                     "asset_pattern":  "DocForgeStudio_Setup_v*.exe",
+                     "latest_version":  "1.10.1",
+                     "download_url":  "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v1.10.1/DocForgeStudio_Setup_v1.10.1.exe",
+                     "sha256":  "4d930b6cab140486910275efe35c860350462347144c6c0851ab175ae4adf989",
+                     "changelog":  "• Fixed: the window could freeze (Not Responding) right after opening\n• New football style with its own special settings: finds the right match, goal and moment from only the script and the voice\n• Finds its own sources from the script, including photos from articles, and checks that the named person is visible\n• Interview clips with translated English subtitles\n• Fixed: exact depth on the depth counter, early warning when a clip is used again too soon, missing default music\n• Several DocForge copies share one vision model, so less memory is used\n• Restart your AI agent after updating so it sees the changes"
+                 }
+             ]
 }
