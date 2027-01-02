@@ -100,10 +100,10 @@
       ],
       "github_repo": "jamesmollik360-arch/app-updates",
       "asset_pattern": "AshPulse_Setup_v*.exe",
-      "latest_version": "1.0.0",
-      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/ashpulse-v1.0.0/AshPulse_Setup_v1.0.0.exe",
-      "sha256": "f2d07a6ce1adbf122542f60506fdc27a365e092dfffc37a5dff1442cb2b9c35d",
-      "changelog": "Initial v1.0.0 release: 3D Global Origin Command Deck, 6 automated radars (Open-Weight AI, SaaS, Creator Pain, Frontier Releases, AI News, and Physical E-Commerce Affiliate Products), Universal Any-Topic Research Autopilot, Marketer Recon & Battlecards, and Hostinger 2-PC sync."
+      "latest_version": "1.1.0",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/ashpulse-v1.1.0/AshPulse_Setup_v1.1.0.exe",
+      "sha256": "71848ca62435cc03ac9c293dc35c790195d71f900a0842297608fdbfc43c9bbd",
+      "changelog": "v1.1.0: Full-width desktop layout with docked Brainstorm, 100% real unique story photos with DB backfill, redesigned Visual Opportunity Studio, animated Signal Radar Scope, and per-PC EN / বাংলা (Bangla) summary language mode."
     }
   ]
 }
