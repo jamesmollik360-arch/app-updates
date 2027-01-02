@@ -88,6 +88,22 @@
       "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/docforge-v2.0.0/DocForgeStudio_Setup_v2.0.0.exe",
       "sha256": "2b71c1e6faf6d4b945d9c7c400a75e46ba61dd9ba3f55c6479a29e5241f3f1af",
       "changelog": "• New window: your videos on the home screen, a player with the real shots, live view while a video is made\n• Write notes on shots; your AI agent carries them out and answers\n• The whole video is planned at once, and each shot says how exact its footage must be\n• New Football Paper style; match videos are checked before downloading and read faster\n• Swap a clip in one step; unconfirmed clips are marked\n• Calmer, better fitting sound effects, with Freesound built in\n• Restart your AI agent after updating so it sees the changes"
+    },
+    {
+      "id": "ash_pulse",
+      "name": "Ash Pulse",
+      "exe_name": "AshPulse.exe",
+      "inno_app_id": "{8E4C9A12-5B71-4E3A-9D24-7F1C6B8A3E50}_is1",
+      "default_paths": [
+        "%LOCALAPPDATA%\\Programs\\Ash Pulse",
+        "%ProgramFiles%\\Ash Pulse"
+      ],
+      "github_repo": "jamesmollik360-arch/app-updates",
+      "asset_pattern": "AshPulse_Setup_v*.exe",
+      "latest_version": "1.0.0",
+      "download_url": "https://github.com/jamesmollik360-arch/app-updates/releases/download/ashpulse-v1.0.0/AshPulse_Setup_v1.0.0.exe",
+      "sha256": "f2d07a6ce1adbf122542f60506fdc27a365e092dfffc37a5dff1442cb2b9c35d",
+      "changelog": "Initial v1.0.0 release: 3D Global Origin Command Deck, 6 automated radars (Open-Weight AI, SaaS, Creator Pain, Frontier Releases, AI News, and Physical E-Commerce Affiliate Products), Universal Any-Topic Research Autopilot, Marketer Recon & Battlecards, and Hostinger 2-PC sync."
     }
   ]
 }
